@@ -367,7 +367,8 @@ function writeHash(){var p=new URLSearchParams();
   if(APP.q)p.set("q",APP.q);
   var h=p.toString();history.replaceState(null,"",h?"#"+h:location.pathname+location.search)}
 function readHash(){var p=new URLSearchParams(location.hash.slice(1));
-  APP.cat=p.get("cat")||"all";APP.sub=p.get("sub")||null;APP.q=p.get("q")||""}
+  APP.cat=p.get("cat")||"all";APP.sub=p.get("sub")||null;APP.q=p.get("q")||"";
+  if(APP.cat!=="all")APP.expanded[APP.cat]=true}
 
 /* ── Rendering ── */
 function groupedList(onPick){
@@ -378,8 +379,8 @@ function groupedList(onPick){
     +'<svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5L2.6 9.3l6.5-.9z"/></svg></span>'
     +'<span class="cat-name">'+t("all")+'</span><span class="cat-count">'+APP.data.meta.total+'</span></button>';
   cats.forEach(function(c){
-    var expanded=APP.expanded[c]||APP.cat===c;
-    html+='<button class="cat-row'+(APP.cat===c&&!APP.sub?" active":"")+(expanded?" expanded":"")+'" data-cat="'+esc(c)+'">'
+    var expanded=!!APP.expanded[c];
+    html+='<button class="cat-row'+(APP.cat===c&&!APP.sub?" active":"")+(expanded?" expanded":"")+'" data-cat="'+esc(c)+'" aria-expanded="'+expanded+'">'
       +catTile(c)+'<span class="cat-name">'+esc(catLabel(c))+'</span>'
       +'<span class="cat-count">'+catTotal(c)+'</span><span class="cat-chevron">›</span></button>';
     html+='<div class="sub-list'+(expanded?" open":"")+'">';
@@ -393,9 +394,9 @@ function bindGrouped(root,after){
   root.querySelectorAll("[data-cat]").forEach(function(el){
     el.addEventListener("click",function(){
       var c=el.dataset.cat,s=el.dataset.sub||null;
-      if(s||c==="all"){APP.cat=c;APP.sub=s;APP.q="";writeHash();renderAll();after&&after();
+      if(s||c==="all"){APP.cat=c;APP.sub=s;APP.q="";if(s)APP.expanded[c]=true;writeHash();renderAll();after&&after();
         window.scrollTo({top:0,behavior:"smooth"})}
-      else if(APP.cat===c&&!APP.sub){APP.expanded[c]=!APP.expanded[c];renderAll()}
+      else if(APP.cat===c&&!APP.sub){APP.expanded[c]=!APP.expanded[c];renderSidebar()}
       else{APP.cat=c;APP.sub=null;APP.q="";APP.expanded[c]=true;writeHash();renderAll();after&&after();
         window.scrollTo({top:0,behavior:"smooth"})}
     })});
