@@ -222,6 +222,34 @@ button{font-family:var(--font);cursor:pointer;border:none;background:none;color:
 @keyframes sheetUp{from{transform:translateY(60px);opacity:.4}to{transform:none;opacity:1}}
 .sheet-grab{width:38px;height:5px;border-radius:99px;background:var(--label3);margin:2px auto 14px}
 .sheet h2{font-size:20px;font-weight:700;margin-bottom:14px}
+
+/* ── Expandable overview ──────────────────────────────── */
+.card-head{display:flex;gap:11px;align-items:center;min-width:0;width:100%;text-align:left;padding:0}
+.expand-chevron{color:var(--label3);font-size:15px;flex-shrink:0;transition:transform .25s}
+.expanded .expand-chevron{transform:rotate(90deg)}
+.card .detail,.list-item .detail{display:none}
+.card.expanded .detail,.list-item.expanded .detail{display:block;animation:rise .25s ease both}
+.card.expanded .card-desc{-webkit-line-clamp:unset}
+.detail{border-top:.5px solid var(--separator);padding-top:12px;margin-top:2px}
+.detail h3{font-size:12.5px;font-weight:600;color:var(--label2);text-transform:uppercase;letter-spacing:.04em;margin-bottom:6px}
+.detail .summary{font-size:14.5px;line-height:1.6}
+.detail .orig{font-size:13.5px;line-height:1.55;color:var(--label2);margin-top:10px;white-space:pre-wrap;word-break:break-word}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:8px;margin-top:14px}
+.fact{background:var(--fill2);border-radius:12px;padding:9px 11px}
+.fact .f-label{font-size:11px;color:var(--label2)}
+.fact .f-value{font-size:13.5px;font-weight:600;margin-top:2px;word-break:break-word}
+.detail .topics{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.detail-actions{display:flex;gap:9px;margin-top:14px;flex-wrap:wrap}
+.btn-primary,.btn-secondary{height:38px;padding:0 18px;border-radius:99px;display:inline-flex;
+  align-items:center;gap:6px;font-size:14px;font-weight:600}
+.btn-primary{background:var(--blue);color:#fff}
+.btn-secondary{background:var(--fill);color:var(--blue)}
+.expand-hint{font-size:12px;color:var(--blue);font-weight:500;margin-left:auto;flex-shrink:0}
+.list-item{position:relative}
+.list-item:not(:last-child)::after{content:"";position:absolute;left:70px;right:0;bottom:0;height:.5px;background:var(--separator)}
+.list-item .list-row::after{display:none}
+.list-item .detail{margin:0 16px 14px 70px}
+@media(max-width:640px){.list-item .detail{margin-left:16px}}
 </style>
 </head>
 <body>
@@ -272,7 +300,7 @@ var I18N={
   results:"个结果",repos:"个仓库",noResult:"没有找到仓库",noResultSub:"换个关键词，或看看其他分类。",
   errTitle:"数据加载失败",errSub:"无法读取 data/stars.json，请稍后再试。",
   synced:"同步于",newBadge:"新收藏",archived:"已归档",uncategorized:"待分类",
-  footer:"数据每周一自动同步 · 分类由 Muse 人工维护 + 规则兜底，不调用 AI 接口"},
+  expand:"展开概述",collapse:"收起",overview:"概述",originalDesc:"原始描述",openGithub:"在 GitHub 打开",homepage:"项目主页",fStarred:"收藏于",fUpdated:"最近更新",fForks:"Fork",fLicense:"许可证",fLanguage:"语言",fCategory:"分类",noDesc:"暂无概述，点开 GitHub 仓库查看。",footer:"数据每周一自动同步 · 分类由 Muse 人工维护 + 规则兜底，不调用 AI 接口"},
  en:{navTitle:"GitHub Stars",loading:"Loading your stars…",tabAll:"All",tabCats:"Categories",tabSearch:"Search",
   title:"My Starred Repos",sub:"Repositories SuzukiRenz starred on GitHub, organized by category and synced weekly.",
   wTotal:"Total Stars",wCats:"Categories",wUpdated:"Last Synced",searchPh:"Search repos, descriptions, topics…",
@@ -281,7 +309,7 @@ var I18N={
   results:"results",repos:"repositories",noResult:"No repositories found",noResultSub:"Try another keyword or category.",
   errTitle:"Failed to load data",errSub:"Could not fetch data/stars.json. Please try again later.",
   synced:"Synced",newBadge:"New",archived:"Archived",uncategorized:"Uncategorized",
-  footer:"Synced every Monday · Categories maintained by Muse + rules, no AI API calls"}
+  expand:"Overview",collapse:"Collapse",overview:"Overview",originalDesc:"Original description",openGithub:"Open on GitHub",homepage:"Homepage",fStarred:"Starred",fUpdated:"Updated",fForks:"Forks",fLicense:"License",fLanguage:"Language",fCategory:"Category",noDesc:"No overview yet. Open the GitHub repo to learn more.",footer:"Synced every Monday · Categories maintained by Muse + rules, no AI API calls"}
 };
 var LANG=localStorage.getItem("stars-lang")||"zh";
 function t(k){return I18N[LANG][k]||k}
@@ -310,14 +338,17 @@ var LANG_COLORS={JavaScript:"#f1e05a",TypeScript:"#3178c6",Python:"#3572A5",Rust
 /* ── State ── */
 var APP={data:null,repoMap:{},cat:"all",sub:null,q:"",
   sort:localStorage.getItem("stars-sort")||"recent",
-  view:localStorage.getItem("stars-view")||"grid",expanded:{}};
+  view:localStorage.getItem("stars-view")||"grid",expanded:{},openRepos:{}};
 function esc(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;")
   .replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#039;")}
 function fmtNum(n){return n>=10000?(n/1000).toFixed(1).replace(/\.0$/,"")+"k":
   n>=1000?(n/1000).toFixed(1)+"k":String(n)}
 function fmtDate(iso){if(!iso)return"—";var d=new Date(iso);
   return d.getFullYear()+"/"+String(d.getMonth()+1).padStart(2,"0")+"/"+String(d.getDate()).padStart(2,"0")}
-function catLabel(c){return c==="Uncategorized"?t("uncategorized"):c}
+var CAT_ZH={"AI / Machine Learning":"人工智能","Productivity & Utility":"效率与工具","Networking & Protocol":"网络与代理","DevOps & Infrastructure":"运维与基础设施","Web Development":"Web 开发","Developer Tools":"开发工具","Security":"安全","Mobile Development":"移动开发","Learning Resource":"学习资源","Data Engineering":"数据工程","Media & Entertainment":"影音娱乐","System Programming":"系统编程","Game Development":"游戏开发","Database":"数据库","Programming Language":"编程语言","Uncategorized":"待分类"};
+var SUB_ZH={"AI Agent":"AI 智能体","Computer Vision":"计算机视觉","LLM / Chat":"大模型与聊天","AI Gateway":"AI 网关","Audio & Speech":"语音音频","Generative Media":"生成式媒体","Prompt Engineering":"提示词工程","Agent Skills":"智能体技能","Fine-tuning":"模型微调","Automation":"自动化","File Management":"文件管理","Remote Desktop":"远程桌面","Desktop Widget":"桌面小组件","News & Feeds":"资讯聚合","Proxy & Gateway":"代理与网关","VPN":"VPN 组网","Container & K8s":"容器与 K8s","Monitoring":"监控探针","Infrastructure as Code":"基础设施即代码","Server Management":"服务器管理","Cloud Platform":"云平台","Static Site":"静态站点","UI Component Library":"UI 组件库","Full-stack":"全栈","Web Performance":"Web 性能","Backend Framework":"后端框架","API & REST":"API 接口","Frontend Framework":"前端框架","Code Quality":"代码质量","Code Intelligence":"代码智能","Browser Automation":"浏览器自动化","Bot Framework":"机器人框架","Code Editor / IDE":"编辑器 / IDE","Design System":"设计系统","GUI Framework":"GUI 框架","Testing":"测试","CLI Tool":"命令行工具","Debugging":"调试","Network Security":"网络安全","Reverse Engineering":"逆向工程","Penetration Testing":"渗透测试","Auth & Identity":"认证与身份","OSINT":"开源情报","Secret Management":"密钥管理","iOS":"iOS","Android":"安卓","Android TV":"安卓电视","Cross-platform":"跨平台","Tutorial":"教程","Awesome List":"精选列表","LaTeX Template":"LaTeX 模板","Data Pipeline":"数据管道","Dataset":"数据集","Data Visualization":"数据可视化","Video & Streaming":"视频与流媒体","3D Modeling":"3D 建模","Image & Design":"图像与设计","Anime":"动漫","Embedded":"嵌入式","Compatibility Layer":"兼容层","Memory Management":"内存管理","Game Tool":"游戏工具","Game Automation":"游戏自动化","Relational DB":"关系型数据库","Language Tool":"语言工具","General":"综合","Note-taking":"笔记","ML Framework":"机器学习框架","Data Science":"数据科学","Embedding & Vector DB":"向量数据库","Web Security":"Web 安全","GraphQL":"GraphQL","CI/CD":"持续集成","Database Ops":"数据库运维","Language Runtime":"语言运行时","Compiler & Transpiler":"编译器","Documentation":"文档","Package Manager":"包管理","NoSQL":"NoSQL","Search Engine":"搜索引擎","ORM & Query Builder":"ORM","Cryptography":"密码学","React Native / Flutter":"React Native / Flutter","Game Engine":"游戏引擎","Graphics & Rendering":"图形渲染","HTTP Client":"HTTP 客户端","WebSocket":"WebSocket","DNS":"DNS","Operating System":"操作系统","Kernel & Driver":"内核与驱动","Terminal":"终端","Task Management":"任务管理","Book / Course":"书籍课程","Roadmap":"学习路线"};
+function catLabel(c){return LANG==="zh"?(CAT_ZH[c]||c):c}
+function subLabel(s){return LANG==="zh"?(SUB_ZH[s]||s):s}
 function catTile(c){var s=CAT_STYLE[c]||CAT_STYLE.Uncategorized;
   return '<span class="cat-tile" style="background:'+s[0]+'"><svg viewBox="0 0 24 24"><path d="'+s[1]+'"/></svg></span>'}
 function catTotal(c){return Object.values(APP.data.categories[c]).reduce(function(a,ids){return a+ids.length},0)}
@@ -354,7 +385,7 @@ function groupedList(onPick){
     html+='<div class="sub-list'+(expanded?" open":"")+'">';
     Object.keys(APP.data.categories[c]).forEach(function(s){
       html+='<button class="sub-row'+(APP.cat===c&&APP.sub===s?" active":"")+'" data-cat="'+esc(c)+'" data-sub="'+esc(s)+'">'
-        +'<span>'+esc(s)+'</span><span>'+APP.data.categories[c][s].length+'</span></button>'});
+        +'<span>'+esc(subLabel(s))+'</span><span>'+APP.data.categories[c][s].length+'</span></button>'});
     html+='</div>'});
   return html+"</div>";
 }
@@ -416,24 +447,57 @@ function badges(r){
   (r.topics||[]).slice(0,2).forEach(function(tp){h+='<span class="pill topic">'+esc(tp)+"</span>"});
   return h;
 }
+function detailHtml(r){
+  var summary=r.summary_zh||"";
+  var orig=(r.description||"").trim();
+  var facts=[
+    [t("fCategory"),catLabel(r.category)+" · "+subLabel(r.subcategory)],
+    [t("fLanguage"),r.language||"—"],
+    ["Stars",fmtNum(r.stars)],[t("fForks"),fmtNum(r.forks)],
+    [t("fStarred"),fmtDate(r.starred_at)],[t("fUpdated"),fmtDate(r.updated_at)],
+    [t("fLicense"),r.license||"—"]
+  ];
+  return '<div class="detail"><h3>'+t("overview")+'</h3>'
+   +'<p class="summary">'+esc(summary||orig||t("noDesc"))+"</p>"
+   +(summary&&orig&&orig!==summary?'<h3 style="margin-top:14px">'+t("originalDesc")+'</h3><p class="orig">'+esc(orig)+"</p>":"")
+   +'<div class="facts">'+facts.map(function(f){
+      return '<div class="fact"><div class="f-label">'+f[0]+'</div><div class="f-value">'+esc(f[1])+"</div></div>"}).join("")+"</div>"
+   +((r.topics||[]).length?'<div class="topics">'+r.topics.map(function(tp){
+      return '<span class="pill topic">'+esc(tp)+"</span>"}).join("")+"</div>":"")
+   +'<div class="detail-actions"><a class="btn-primary" href="'+esc(r.html_url)
+   +'" target="_blank" rel="noopener noreferrer">'+t("openGithub")+"</a>"
+   +(r.homepage?'<a class="btn-secondary" href="'+esc(r.homepage)
+     +'" target="_blank" rel="noopener noreferrer">'+t("homepage")+"</a>":"")
+   +"</div></div>";
+}
 function cardHtml(r,i){
-  return '<a class="card" style="animation-delay:'+Math.min(i*24,240)+'ms" href="'+esc(r.html_url)
-   +'" target="_blank" rel="noopener noreferrer"><div class="card-top">'
+  var open=!!APP.openRepos[r.id];
+  var desc=r.summary_zh||r.description||"";
+  return '<article class="card'+(open?" expanded":"")+'" style="animation-delay:'+Math.min(i*24,240)+'ms">'
+   +'<button class="card-head expand-btn" data-repo="'+r.id+'" aria-expanded="'+open+'">'
    +'<img class="avatar" loading="lazy" src="https://github.com/'+encodeURIComponent(r.owner)+'.png?size=84" alt="" />'
-   +'<div class="card-names"><div class="card-name">'+esc(r.name)+'</div>'
-   +'<div class="card-owner">'+esc(r.owner)+"</div></div>"
-   +'<span class="card-stars">'+starSvg()+fmtNum(r.stars)+"</span></div>"
-   +(r.description?'<p class="card-desc">'+esc(r.description)+"</p>":"")
-   +'<div class="card-meta">'+badges(r)+"</div></a>";
+   +'<span class="card-names"><span class="card-name" style="display:block">'+esc(r.name)+'</span>'
+   +'<span class="card-owner" style="display:block">'+esc(r.owner)+"</span></span>"
+   +'<span class="card-stars">'+starSvg()+fmtNum(r.stars)+"</span>"
+   +'<span class="expand-chevron">›</span></button>'
+   +(desc?'<p class="card-desc">'+esc(desc)+"</p>":"")
+   +'<div class="card-meta">'+badges(r)
+   +'<span class="expand-hint">'+(open?t("collapse"):t("expand"))+"</span></div>"
+   +detailHtml(r)+"</article>";
 }
 function rowHtml(r){
-  return '<a class="list-row" href="'+esc(r.html_url)+'" target="_blank" rel="noopener noreferrer">'
+  var open=!!APP.openRepos[r.id];
+  var desc=r.summary_zh||r.description||"";
+  return '<div class="list-item'+(open?" expanded":"")+'">'
+   +'<button class="list-row expand-btn" data-repo="'+r.id+'" aria-expanded="'+open+'" style="width:100%;text-align:left">'
    +'<img class="avatar" loading="lazy" src="https://github.com/'+encodeURIComponent(r.owner)+'.png?size=76" alt="" />'
-   +'<div class="list-main"><div class="list-name">'+esc(r.name)
-   +' <span style="color:var(--label3);font-weight:400">/ '+esc(r.owner)+"</span></div>"
-   +(r.description?'<div class="list-desc">'+esc(r.description)+"</div>":"")+"</div>"
-   +'<div class="list-side"><span class="card-stars">'+starSvg()+fmtNum(r.stars)+"</span>"
-   +'<span class="lang">'+esc(r.language||"")+"</span></div></a>";
+   +'<span class="list-main"><span class="list-name" style="display:block">'+esc(r.name)
+   +' <span style="color:var(--label3);font-weight:400">/ '+esc(r.owner)+"</span></span>"
+   +(desc?'<span class="list-desc" style="display:block">'+esc(desc)+"</span>":"")+"</span>"
+   +'<span class="list-side"><span class="card-stars">'+starSvg()+fmtNum(r.stars)+"</span>"
+   +'<span class="lang">'+esc(r.language||"")+"</span></span>"
+   +'<span class="expand-chevron">›</span></button>'
+   +detailHtml(r)+"</div>";
 }
 function repoBlock(repos){
   if(!repos.length)return emptyHtml();
@@ -456,7 +520,7 @@ function renderMain(){
   if(APP.q){
     var q=APP.q.toLowerCase();
     var res=sortRepos(data.repos.filter(function(r){
-      return [r.full_name,r.description,r.language,r.category,r.subcategory,
+      return [r.full_name,r.description,r.summary_zh||"",r.language,r.category,r.subcategory,catLabel(r.category),subLabel(r.subcategory),
         (r.topics||[]).join(" ")].join(" ").toLowerCase().includes(q)}));
     html+=sectionHtml("“"+APP.q+"”",res.length,res);
   }else if(APP.cat==="all"){
@@ -470,12 +534,12 @@ function renderMain(){
   }else if(APP.sub){
     var ids=(data.categories[APP.cat]||{})[APP.sub]||[];
     var repos=ids.map(function(id){return APP.repoMap[id]}).filter(Boolean);
-    html+=sectionHtml(APP.sub,repos.length,sortRepos(repos));
+    html+=sectionHtml(subLabel(APP.sub),repos.length,sortRepos(repos));
   }else{
     var subs=data.categories[APP.cat]||{};
     Object.keys(subs).forEach(function(s){
       var repos=subs[s].map(function(id){return APP.repoMap[id]}).filter(Boolean);
-      html+=sectionHtml(s,repos.length,sortRepos(repos));
+      html+=sectionHtml(subLabel(s),repos.length,sortRepos(repos));
     });
     if(!Object.keys(subs).length)html+=emptyHtml();
   }
@@ -503,6 +567,16 @@ function bindToolbar(){
   document.querySelectorAll("[data-chip]").forEach(function(b){
     b.addEventListener("click",function(){APP.cat=b.dataset.chip;APP.sub=null;APP.q="";
       writeHash();renderAll();window.scrollTo({top:0,behavior:"smooth"})})});
+  document.querySelectorAll(".expand-btn").forEach(function(b){
+    b.addEventListener("click",function(){
+      var id=b.dataset.repo;
+      APP.openRepos[id]=!APP.openRepos[id];
+      var wrap=b.closest(".card,.list-item");
+      wrap.classList.toggle("expanded",APP.openRepos[id]);
+      b.setAttribute("aria-expanded",APP.openRepos[id]);
+      var hint=wrap.querySelector(".expand-hint");
+      if(hint)hint.textContent=APP.openRepos[id]?t("collapse"):t("expand");
+    })});
   document.querySelectorAll("[data-more]").forEach(function(b){
     b.addEventListener("click",function(){APP.cat=b.dataset.more;APP.sub=null;
       APP.expanded[APP.cat]=true;writeHash();renderAll();

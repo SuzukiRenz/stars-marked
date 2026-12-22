@@ -2,7 +2,7 @@
   "meta": {
     "user": "SuzukiRenz",
     "total": 255,
-    "updated_at": "2026-12-22T21:09:55Z",
+    "updated_at": "2026-12-22T21:18:11Z",
     "category_count": 15,
     "classifier": "manual-overrides + rules (no AI API)"
   },
@@ -124,7 +124,6 @@
         175189399
       ],
       "File Management": [
-        1461522454,
         1477787589,
         615715104,
         1000524955,
@@ -359,6 +358,22 @@
         1348410551
       ]
     },
+    "System Programming": {
+      "Embedded": [
+        317263628,
+        102578345,
+        408083942
+      ],
+      "Windows Shell": [
+        1461522454
+      ],
+      "Compatibility Layer": [
+        1480450111
+      ],
+      "Memory Management": [
+        88327406
+      ]
+    },
     "Data Engineering": {
       "Data Pipeline": [
         872119017,
@@ -386,19 +401,6 @@
       ],
       "Anime": [
         798049841
-      ]
-    },
-    "System Programming": {
-      "Embedded": [
-        317263628,
-        102578345,
-        408083942
-      ],
-      "Compatibility Layer": [
-        1480450111
-      ],
-      "Memory Management": [
-        88327406
       ]
     },
     "Game Development": {
@@ -462,7 +464,8 @@
       "updated_at": "2026-12-22T21:08:45Z",
       "starred_at": "2026-12-22T20:50:25Z",
       "category": "Networking & Protocol",
-      "subcategory": "VPN"
+      "subcategory": "VPN",
+      "summary_zh": "非官方 Cloudflare WARP 客户端，提供系统级 VPN 和本地代理，支持链式代理与分流规则。"
     },
     {
       "id": 1168827461,
@@ -492,7 +495,8 @@
       "updated_at": "2026-12-22T21:09:52Z",
       "starred_at": "2026-12-19T13:55:38Z",
       "category": "Developer Tools",
-      "subcategory": "Design System"
+      "subcategory": "Design System",
+      "summary_zh": "按苹果人机界面规范审查跨平台 UI 设计的技能包，供 AI 编程助手调用。"
     },
     {
       "id": 1439081521,
@@ -516,7 +520,8 @@
       "updated_at": "2026-12-22T21:06:01Z",
       "starred_at": "2026-12-19T13:31:27Z",
       "category": "Web Development",
-      "subcategory": "UI Component Library"
+      "subcategory": "UI Component Library",
+      "summary_zh": "React 液态玻璃 UI 组件库，按钮和开关带 WebGL 折射与弹簧物理效果。"
     },
     {
       "id": 1460661203,
@@ -543,7 +548,8 @@
       "updated_at": "2026-12-22T06:50:02Z",
       "starred_at": "2026-12-17T02:17:28Z",
       "category": "Database",
-      "subcategory": "Relational DB"
+      "subcategory": "Relational DB",
+      "summary_zh": "兼容 MySQL 的高性能数据库，同时支持事务与分析负载，并内置面向 AI 的检索能力。"
     },
     {
       "id": 1440956372,
@@ -555,14 +561,15 @@
       "homepage": "",
       "topics": [],
       "language": "Rust",
-      "stars": 54966,
+      "stars": 54969,
       "forks": 10768,
       "archived": false,
       "license": "Apache-2.0",
-      "updated_at": "2026-12-22T21:04:39Z",
+      "updated_at": "2026-12-22T21:18:07Z",
       "starred_at": "2026-12-15T11:25:21Z",
       "category": "Developer Tools",
-      "subcategory": "Code Intelligence"
+      "subcategory": "Code Intelligence",
+      "summary_zh": "分析任意网站、应用或游戏的运行方式，再让 AI 编程智能体照着做出自己的版本。"
     },
     {
       "id": 1481116531,
@@ -583,14 +590,15 @@
         "step"
       ],
       "language": "Rust",
-      "stars": 36013,
+      "stars": 36017,
       "forks": 2765,
       "archived": false,
       "license": "GPL-3.0",
-      "updated_at": "2026-12-22T21:08:23Z",
+      "updated_at": "2026-12-22T21:17:09Z",
       "starred_at": "2026-12-13T09:57:10Z",
       "category": "Media & Entertainment",
-      "subcategory": "3D Modeling"
+      "subcategory": "3D Modeling",
+      "summary_zh": "面向 AI 智能体的轻量 Rust 三维建模引擎，提供命令行和 MCP 接口，可替代无头 Blender。"
     },
     {
       "id": 1209343409,
@@ -612,14 +620,15 @@
         "rust"
       ],
       "language": "Rust",
-      "stars": 42576,
+      "stars": 42579,
       "forks": 3469,
       "archived": false,
       "license": "Apache-2.0",
-      "updated_at": "2026-12-22T20:51:56Z",
+      "updated_at": "2026-12-22T21:17:48Z",
       "starred_at": "2026-12-09T19:20:14Z",
       "category": "Developer Tools",
-      "subcategory": "Browser Automation"
+      "subcategory": "Browser Automation",
+      "summary_zh": "面向 AI 助手和网页抓取的无头浏览器，带反检测能力。"
     },
     {
       "id": 1365582966,
@@ -648,7 +657,8 @@
       "updated_at": "2026-12-22T15:45:39Z",
       "starred_at": "2026-12-09T12:59:49Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Gateway"
+      "subcategory": "AI Gateway",
+      "summary_zh": "本地 AI 路由网关，复用各家客户端登录态，用一个地址统一调用多家模型额度。"
     },
     {
       "id": 370004230,
@@ -669,7 +679,8 @@
       "updated_at": "2026-12-22T20:16:38Z",
       "starred_at": "2026-12-08T10:54:05Z",
       "category": "Learning Resource",
-      "subcategory": "Awesome List"
+      "subcategory": "Awesome List",
+      "summary_zh": "免费网络资源导航合集，按影音、软件、隐私等分类整理各类免费站点和工具。"
     },
     {
       "id": 162998479,
@@ -705,7 +716,8 @@
       "updated_at": "2026-12-22T20:51:45Z",
       "starred_at": "2026-12-08T10:48:15Z",
       "category": "Security",
-      "subcategory": "OSINT"
+      "subcategory": "OSINT",
+      "summary_zh": "按用户名跨社交网络查找账号的开源情报工具，用于核查某人在各平台的注册情况。"
     },
     {
       "id": 1461522454,
@@ -717,14 +729,15 @@
       "homepage": "",
       "topics": [],
       "language": "Rust",
-      "stars": 8577,
+      "stars": 8599,
       "forks": 587,
       "archived": false,
       "license": "Apache-2.0",
-      "updated_at": "2026-12-22T21:08:55Z",
+      "updated_at": "2026-12-22T21:17:42Z",
       "starred_at": "2026-12-05T23:44:42Z",
-      "category": "Productivity & Utility",
-      "subcategory": "File Management"
+      "category": "System Programming",
+      "subcategory": "Windows Shell",
+      "summary_zh": "用 Rust 重写的 Windows 桌面外壳，含任务栏、文件管理器、搜索、任务管理器和磁盘清理。"
     },
     {
       "id": 1480450111,
@@ -736,14 +749,15 @@
       "homepage": "",
       "topics": [],
       "language": "C++",
-      "stars": 8260,
+      "stars": 8261,
       "forks": 532,
       "archived": false,
       "license": "Apache-2.0",
-      "updated_at": "2026-12-22T21:06:21Z",
+      "updated_at": "2026-12-22T21:16:37Z",
       "starred_at": "2026-12-03T07:14:44Z",
       "category": "System Programming",
-      "subcategory": "Compatibility Layer"
+      "subcategory": "Compatibility Layer",
+      "summary_zh": "在 Windows 上运行 Mac 应用的兼容层，可独立窗口使用或切换完整 Mac 桌面模式。"
     },
     {
       "id": 1477787589,
@@ -769,7 +783,8 @@
       "updated_at": "2026-12-22T19:59:51Z",
       "starred_at": "2026-12-02T11:03:30Z",
       "category": "Productivity & Utility",
-      "subcategory": "File Management"
+      "subcategory": "File Management",
+      "summary_zh": "绕过百度网盘限速的下载工具，提升网盘文件的下载速度。"
     },
     {
       "id": 1443805845,
@@ -795,7 +810,8 @@
       "updated_at": "2026-12-22T15:31:18Z",
       "starred_at": "2026-11-30T09:14:30Z",
       "category": "Productivity & Utility",
-      "subcategory": "Desktop Widget"
+      "subcategory": "Desktop Widget",
+      "summary_zh": "Rust 写的 Windows 桌面信息岛，集中显示天气、性能、歌词、日程和待办等信息。"
     },
     {
       "id": 1454855558,
@@ -823,7 +839,8 @@
       "updated_at": "2026-12-22T15:56:15Z",
       "starred_at": "2026-11-25T06:47:33Z",
       "category": "Productivity & Utility",
-      "subcategory": "Remote Desktop"
+      "subcategory": "Remote Desktop",
+      "summary_zh": "把闲置电视遥控器变成电脑和安卓设备的控制器，支持语音输入，纯本地运行。"
     },
     {
       "id": 237523442,
@@ -849,7 +866,8 @@
       "updated_at": "2026-12-22T20:59:45Z",
       "starred_at": "2026-11-21T11:18:48Z",
       "category": "Networking & Protocol",
-      "subcategory": "VPN"
+      "subcategory": "VPN",
+      "summary_zh": "基于 WireGuard 的组网工具，把多台设备连成一个安全的私有网络，免去手动配置 VPN。"
     },
     {
       "id": 1452123445,
@@ -881,7 +899,8 @@
       "updated_at": "2026-12-22T20:11:50Z",
       "starred_at": "2026-11-21T08:25:55Z",
       "category": "Mobile Development",
-      "subcategory": "iOS"
+      "subcategory": "iOS",
+      "summary_zh": "iOS 系统配置工具箱，可调整国行 Apple 智能、eSIM 和 MobileGestalt 设置。"
     },
     {
       "id": 764024387,
@@ -913,7 +932,8 @@
       "updated_at": "2026-12-22T13:18:46Z",
       "starred_at": "2026-11-20T16:01:06Z",
       "category": "Productivity & Utility",
-      "subcategory": "Remote Desktop"
+      "subcategory": "Remote Desktop",
+      "summary_zh": "基于 WebRTC 的远程桌面与游戏串流工具，可跨设备控制电脑和串流游戏画面。"
     },
     {
       "id": 1450963843,
@@ -925,14 +945,15 @@
       "homepage": "",
       "topics": [],
       "language": "Swift",
-      "stars": 10365,
+      "stars": 10364,
       "forks": 2849,
       "archived": false,
       "license": "GPL-3.0",
-      "updated_at": "2026-12-22T21:02:38Z",
+      "updated_at": "2026-12-22T21:16:40Z",
       "starred_at": "2026-11-19T03:35:48Z",
       "category": "Mobile Development",
-      "subcategory": "iOS"
+      "subcategory": "iOS",
+      "summary_zh": "iOS 系统配置编辑工具，可修改地区代码等设置，带设备预设和备份功能。"
     },
     {
       "id": 1413021530,
@@ -961,7 +982,8 @@
       "updated_at": "2026-12-22T20:21:18Z",
       "starred_at": "2026-11-18T07:53:57Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "部署在自己 Cloudflare 账号里的个人 AI 助手，带记忆、任务与定时提醒功能。"
     },
     {
       "id": 1444372497,
@@ -987,7 +1009,8 @@
       "updated_at": "2026-12-22T18:47:29Z",
       "starred_at": "2026-11-17T13:18:33Z",
       "category": "Media & Entertainment",
-      "subcategory": "Video & Streaming"
+      "subcategory": "Video & Streaming",
+      "summary_zh": "插件化媒体播放器，支持安卓和 Windows，可通过插件扩展影视资源来源。"
     },
     {
       "id": 1438478196,
@@ -1016,7 +1039,8 @@
       "updated_at": "2026-12-22T20:54:40Z",
       "starred_at": "2026-11-16T10:13:21Z",
       "category": "Mobile Development",
-      "subcategory": "Android"
+      "subcategory": "Android",
+      "summary_zh": "Windows 上的安卓应用运行器，双击 APK 即可安装并以独立窗口运行。"
     },
     {
       "id": 1335211378,
@@ -1052,7 +1076,8 @@
       "updated_at": "2026-12-22T20:53:20Z",
       "starred_at": "2026-11-16T07:36:13Z",
       "category": "Security",
-      "subcategory": "Reverse Engineering"
+      "subcategory": "Reverse Engineering",
+      "summary_zh": "全自动 AI 逆向工程工作台，集成 Ghidra、x64dbg 等工具并提供 MCP 接口。"
     },
     {
       "id": 1453604719,
@@ -1071,7 +1096,8 @@
       "updated_at": "2026-12-22T20:09:47Z",
       "starred_at": "2026-11-15T23:53:14Z",
       "category": "Mobile Development",
-      "subcategory": "Android"
+      "subcategory": "Android",
+      "summary_zh": "免 Root 清除国产安卓系统预装的隐私数据收集模块，减少后台数据上报。"
     },
     {
       "id": 1383809012,
@@ -1106,7 +1132,8 @@
       "updated_at": "2026-12-22T20:58:36Z",
       "starred_at": "2026-11-13T05:51:09Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "把多个 AI 订阅额度汇成一个池子供智能体轮流使用，一个用完自动切换到下一个。"
     },
     {
       "id": 615715104,
@@ -1125,7 +1152,8 @@
       "updated_at": "2026-12-17T01:04:29Z",
       "starred_at": "2026-11-13T05:41:41Z",
       "category": "Productivity & Utility",
-      "subcategory": "File Management"
+      "subcategory": "File Management",
+      "summary_zh": "为 AList 文件服务加一层 WebDAV 加解密代理，加密文件也能在线播放和查看。"
     },
     {
       "id": 1432967563,
@@ -1149,14 +1177,15 @@
         "llm"
       ],
       "language": "Dart",
-      "stars": 70300,
+      "stars": 70303,
       "forks": 2644,
       "archived": false,
       "license": "AGPL-3.0",
-      "updated_at": "2026-12-22T21:08:28Z",
+      "updated_at": "2026-12-22T21:14:58Z",
       "starred_at": "2026-11-13T04:56:38Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "把 AI 编程智能体装进手机，可在本机运行或远程操控电脑上的智能体。"
     },
     {
       "id": 1206390571,
@@ -1189,13 +1218,14 @@
       ],
       "language": "Python",
       "stars": 134125,
-      "forks": 15037,
+      "forks": 15038,
       "archived": false,
       "license": "AGPL-3.0",
       "updated_at": "2026-12-22T21:09:31Z",
       "starred_at": "2026-11-12T09:47:50Z",
       "category": "AI / Machine Learning",
-      "subcategory": "Audio & Speech"
+      "subcategory": "Audio & Speech",
+      "summary_zh": "本地运行的开源语音工作室，支持声音克隆、视频配音、听写转录和有声书制作。"
     },
     {
       "id": 1387649779,
@@ -1214,7 +1244,8 @@
       "updated_at": "2026-12-22T16:58:27Z",
       "starred_at": "2026-11-10T18:41:44Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Gateway"
+      "subcategory": "AI Gateway",
+      "summary_zh": "把 Muse 网页服务封装成 OpenAI 兼容接口，支持对话、生图生视频和多账号轮转。"
     },
     {
       "id": 1376092823,
@@ -1241,7 +1272,8 @@
       "updated_at": "2026-12-20T02:52:53Z",
       "starred_at": "2026-11-01T16:19:27Z",
       "category": "DevOps & Infrastructure",
-      "subcategory": "Server Management"
+      "subcategory": "Server Management",
+      "summary_zh": "基于 Cloudflare Workers 的 WebSSH 工作台，支持主机管理、SFTP 和进程监控。"
     },
     {
       "id": 709730860,
@@ -1266,7 +1298,8 @@
       "updated_at": "2026-12-22T16:32:42Z",
       "starred_at": "2026-10-30T15:45:17Z",
       "category": "Developer Tools",
-      "subcategory": "Bot Framework"
+      "subcategory": "Bot Framework",
+      "summary_zh": "聊天机器人开发框架，主要用于构建 QQ 机器人及相关消息处理逻辑。"
     },
     {
       "id": 811824730,
@@ -1285,7 +1318,8 @@
       "updated_at": "2026-12-22T17:29:52Z",
       "starred_at": "2026-10-28T06:27:50Z",
       "category": "Game Development",
-      "subcategory": "Game Automation"
+      "subcategory": "Game Automation",
+      "summary_zh": "《绝区零》全自动辅助工具，自动完成每日、空洞等玩法，支持自动闪避与手柄。"
     },
     {
       "id": 1424575213,
@@ -1304,7 +1338,8 @@
       "updated_at": "2026-12-19T19:29:08Z",
       "starred_at": "2026-10-23T05:59:41Z",
       "category": "Mobile Development",
-      "subcategory": "iOS"
+      "subcategory": "iOS",
+      "summary_zh": "在红米 Note 12 上运行 iOS 16 用户态与 XNU 内核的实验性项目。"
     },
     {
       "id": 1426780056,
@@ -1323,7 +1358,8 @@
       "updated_at": "2026-12-22T20:48:48Z",
       "starred_at": "2026-10-20T17:06:20Z",
       "category": "Mobile Development",
-      "subcategory": "Android TV"
+      "subcategory": "Android TV",
+      "summary_zh": "参照 tvOS 设计的国产安卓电视桌面，无广告，开机自动接管系统桌面。"
     },
     {
       "id": 1404197626,
@@ -1351,7 +1387,8 @@
       "updated_at": "2026-12-22T20:36:54Z",
       "starred_at": "2026-10-20T03:19:42Z",
       "category": "AI / Machine Learning",
-      "subcategory": "Generative Media"
+      "subcategory": "Generative Media",
+      "summary_zh": "开源 AI 视频智能体，把编程智能体变成视频制作工具，并提供可视化编辑器修改成片。"
     },
     {
       "id": 814684486,
@@ -1368,14 +1405,15 @@
         "uikit"
       ],
       "language": "Rust",
-      "stars": 23738,
+      "stars": 23739,
       "forks": 1502,
       "archived": false,
       "license": "NOASSERTION",
-      "updated_at": "2026-12-22T20:50:44Z",
+      "updated_at": "2026-12-22T21:15:32Z",
       "starred_at": "2026-10-19T07:17:16Z",
       "category": "Developer Tools",
-      "subcategory": "GUI Framework"
+      "subcategory": "GUI Framework",
+      "summary_zh": "基于 GPUI 的 Rust 图形界面组件库，用于构建跨平台桌面应用。"
     },
     {
       "id": 1348664175,
@@ -1400,7 +1438,8 @@
       "updated_at": "2026-12-21T15:00:07Z",
       "starred_at": "2026-10-16T17:06:48Z",
       "category": "DevOps & Infrastructure",
-      "subcategory": "Monitoring"
+      "subcategory": "Monitoring",
+      "summary_zh": "用 Rust 写的轻量级服务器探针，基于 Axum 和 SQLite 做状态监控。"
     },
     {
       "id": 1209966933,
@@ -1433,14 +1472,15 @@
         "typescript"
       ],
       "language": "TypeScript",
-      "stars": 507792,
-      "forks": 121054,
+      "stars": 507798,
+      "forks": 121055,
       "archived": false,
       "license": "MIT",
-      "updated_at": "2026-12-22T21:09:34Z",
+      "updated_at": "2026-12-22T21:16:56Z",
       "starred_at": "2026-10-12T16:51:47Z",
       "category": "Security",
-      "subcategory": "Reverse Engineering"
+      "subcategory": "Reverse Engineering",
+      "summary_zh": "面向 AI 智能体的逆向工程工具，可分析应用行为乃至原生二进制文件。"
     },
     {
       "id": 1373614120,
@@ -1459,7 +1499,8 @@
       "updated_at": "2026-12-22T20:58:14Z",
       "starred_at": "2026-10-11T19:24:25Z",
       "category": "Media & Entertainment",
-      "subcategory": "Image & Design"
+      "subcategory": "Image & Design",
+      "summary_zh": "Mac 平台的图像编辑软件，定位为 Photoshop 的轻量替代品。"
     },
     {
       "id": 931352845,
@@ -1489,7 +1530,8 @@
       "updated_at": "2026-12-22T20:27:46Z",
       "starred_at": "2026-10-10T08:51:46Z",
       "category": "AI / Machine Learning",
-      "subcategory": "Prompt Engineering"
+      "subcategory": "Prompt Engineering",
+      "summary_zh": "AI 提示词优化工具，帮助改写提示词以获得更稳定、更高质量的模型输出。"
     },
     {
       "id": 798049841,
@@ -1517,7 +1559,8 @@
       "updated_at": "2026-12-22T20:12:57Z",
       "starred_at": "2026-10-09T09:47:17Z",
       "category": "Media & Entertainment",
-      "subcategory": "Anime"
+      "subcategory": "Anime",
+      "summary_zh": "基于自定义采集规则的跨平台番剧应用，支持在线观看、弹幕和实时超分辨率。"
     },
     {
       "id": 1317096618,
@@ -1536,7 +1579,8 @@
       "updated_at": "2026-12-22T07:18:44Z",
       "starred_at": "2026-09-30T09:46:15Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "应用宝协议服务，支持扫码登录、账号与 OpenID 管理、令牌自动续期。"
     },
     {
       "id": 1184985738,
@@ -1555,7 +1599,8 @@
       "updated_at": "2026-12-22T07:07:34Z",
       "starred_at": "2026-09-28T10:44:12Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "给本机 AI 助手补齐联网能力的技能包，含浏览器控制和站点经验积累。"
     },
     {
       "id": 1249712804,
@@ -1574,7 +1619,8 @@
       "updated_at": "2026-12-22T11:43:49Z",
       "starred_at": "2026-09-19T12:27:34Z",
       "category": "DevOps & Infrastructure",
-      "subcategory": "Monitoring"
+      "subcategory": "Monitoring",
+      "summary_zh": "基于 Cloudflare Workers 的多服务器监控探针，支持实时监控、离线告警、到期通知、延迟追踪和地图展示。"
     },
     {
       "id": 1162410458,
@@ -1602,7 +1648,8 @@
       "updated_at": "2026-12-22T20:41:11Z",
       "starred_at": "2026-09-15T12:00:04Z",
       "category": "Productivity & Utility",
-      "subcategory": "News & Feeds"
+      "subcategory": "News & Feeds",
+      "summary_zh": "用 AI 聚合新闻源生成中英文每日简报的个人新闻雷达，可推送到飞书等渠道。"
     },
     {
       "id": 1175900220,
@@ -1637,7 +1684,8 @@
       "updated_at": "2026-12-22T15:19:31Z",
       "starred_at": "2026-09-15T11:33:28Z",
       "category": "Security",
-      "subcategory": "Secret Management"
+      "subcategory": "Secret Management",
+      "summary_zh": "为 AI 智能体保管各类密钥的开源保险库，统一管理凭证的存取与使用。"
     },
     {
       "id": 65214191,
@@ -1665,7 +1713,8 @@
       "updated_at": "2026-12-22T14:21:18Z",
       "starred_at": "2026-09-15T11:32:01Z",
       "category": "Networking & Protocol",
-      "subcategory": "Proxy & Gateway"
+      "subcategory": "Proxy & Gateway",
+      "summary_zh": "云原生高性能代理，常作微服务的边缘网关和服务网格数据面使用。"
     },
     {
       "id": 1017550802,
@@ -1698,14 +1747,15 @@
         "pentesting-tools"
       ],
       "language": "Python",
-      "stars": 16404,
+      "stars": 16405,
       "forks": 3356,
       "archived": false,
       "license": "MIT",
-      "updated_at": "2026-12-22T21:03:59Z",
+      "updated_at": "2026-12-22T21:11:54Z",
       "starred_at": "2026-09-12T15:35:37Z",
       "category": "Security",
-      "subcategory": "Penetration Testing"
+      "subcategory": "Penetration Testing",
+      "summary_zh": "MCP 服务器，让 AI 智能体自主调用 150 多种安全工具做渗透测试和漏洞挖掘。"
     },
     {
       "id": 993475914,
@@ -1724,7 +1774,8 @@
       "updated_at": "2026-12-22T21:09:10Z",
       "starred_at": "2026-09-11T07:51:10Z",
       "category": "DevOps & Infrastructure",
-      "subcategory": "Container & K8s"
+      "subcategory": "Container & K8s",
+      "summary_zh": "苹果官方容器工具，在 Mac 上用轻量虚拟机创建和运行 Linux 容器。"
     },
     {
       "id": 1342691290,
@@ -1743,7 +1794,8 @@
       "updated_at": "2026-12-20T14:55:10Z",
       "starred_at": "2026-09-07T15:54:47Z",
       "category": "Developer Tools",
-      "subcategory": "Browser Automation"
+      "subcategory": "Browser Automation",
+      "summary_zh": "给 Chromium 打源码级补丁并提供 Python 与 Node SDK 的浏览器自动化工具，可精细伪装浏览器指纹。"
     },
     {
       "id": 1348410551,
@@ -1762,7 +1814,8 @@
       "updated_at": "2026-12-22T11:32:50Z",
       "starred_at": "2026-08-28T07:04:09Z",
       "category": "Learning Resource",
-      "subcategory": "LaTeX Template"
+      "subcategory": "LaTeX Template",
+      "summary_zh": "一个 XeLaTeX 排版工程示例，展示小开本册子的排版与编译方法。"
     },
     {
       "id": 1184892122,
@@ -1792,7 +1845,8 @@
       "updated_at": "2026-12-22T18:19:58Z",
       "starred_at": "2026-07-19T06:49:23Z",
       "category": "Data Engineering",
-      "subcategory": "Dataset"
+      "subcategory": "Dataset",
+      "summary_zh": "健身动作数据集，含一千三百多个动作的动画图、肌肉部位和分步说明。"
     },
     {
       "id": 1234870142,
@@ -1819,7 +1873,8 @@
       "updated_at": "2026-12-22T13:28:26Z",
       "starred_at": "2026-07-11T14:08:13Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "Grok 账号注册自动化与管理工具，支持多邮箱、多线程和代理池批量操作。"
     },
     {
       "id": 1230751102,
@@ -1838,7 +1893,8 @@
       "updated_at": "2026-12-22T20:09:39Z",
       "starred_at": "2026-06-29T11:26:57Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "Codex 桌面应用的增强工具，改善 AI 编程智能体的使用体验。"
     },
     {
       "id": 1237819660,
@@ -1857,7 +1913,8 @@
       "updated_at": "2026-12-22T20:58:18Z",
       "starred_at": "2026-06-22T14:39:37Z",
       "category": "Security",
-      "subcategory": "Reverse Engineering"
+      "subcategory": "Reverse Engineering",
+      "summary_zh": "逆向与渗透技能路由包，让 AI 编程客户端自动选择工具链并积累安全经验。"
     },
     {
       "id": 717197250,
@@ -1888,7 +1945,8 @@
       "updated_at": "2026-12-22T21:01:44Z",
       "starred_at": "2026-06-22T11:16:04Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Gateway"
+      "subcategory": "AI Gateway",
+      "summary_zh": "可自托管的大模型网关，统一兼容 OpenAI、Claude、Gemini 接口，带路由与计费统计。"
     },
     {
       "id": 1142983825,
@@ -1904,10 +1962,11 @@
       "forks": 24163,
       "archived": false,
       "license": "",
-      "updated_at": "2026-12-22T21:09:02Z",
+      "updated_at": "2026-12-22T21:10:02Z",
       "starred_at": "2026-06-08T13:14:45Z",
       "category": "AI / Machine Learning",
-      "subcategory": "Agent Skills"
+      "subcategory": "Agent Skills",
+      "summary_zh": "一份改进编程智能体行为的规则文件，总结大模型写代码时的常见坑与应对方法。"
     },
     {
       "id": 1249261520,
@@ -1926,7 +1985,8 @@
       "updated_at": "2026-12-22T14:28:05Z",
       "starred_at": "2026-06-03T03:35:07Z",
       "category": "Networking & Protocol",
-      "subcategory": "Proxy & Gateway"
+      "subcategory": "Proxy & Gateway",
+      "summary_zh": "借助 VPN Gate 公共节点，让 Linux 设备以干净的境外 IP 出站访问网络。"
     },
     {
       "id": 1137078255,
@@ -1938,14 +1998,15 @@
       "homepage": "https://colbymchenry.github.io/codegraph/",
       "topics": [],
       "language": "TypeScript",
-      "stars": 80854,
+      "stars": 80855,
       "forks": 5394,
       "archived": false,
       "license": "MIT",
-      "updated_at": "2026-12-22T21:04:04Z",
+      "updated_at": "2026-12-22T21:17:06Z",
       "starred_at": "2026-05-23T16:06:41Z",
       "category": "Developer Tools",
-      "subcategory": "Code Intelligence"
+      "subcategory": "Code Intelligence",
+      "summary_zh": "为 AI 编程助手预建本地代码知识图谱并随代码变化同步，减少查代码时的 token 和工具调用。"
     },
     {
       "id": 1168073473,
@@ -1977,7 +2038,8 @@
       "updated_at": "2026-12-22T05:39:35Z",
       "starred_at": "2026-05-22T07:15:23Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Gateway"
+      "subcategory": "AI Gateway",
+      "summary_zh": "自托管的 AI 网关，把多个编程 CLI 的模型接口统一成一个端点，带控制台、日志和额度管理。"
     },
     {
       "id": 1205523418,
@@ -1996,7 +2058,8 @@
       "updated_at": "2026-12-22T17:10:22Z",
       "starred_at": "2026-05-20T12:12:24Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "Chrome 扩展，用于自动注册 GPT、Kiro、Grok 等账号并批量上传管理。"
     },
     {
       "id": 436286849,
@@ -2021,7 +2084,8 @@
       "updated_at": "2026-12-22T05:34:12Z",
       "starred_at": "2026-05-20T02:24:21Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "B 站自动任务工具，自动完成签到、投币等日常，支持 Docker、青龙等部署。"
     },
     {
       "id": 1137711311,
@@ -2059,7 +2123,8 @@
       "updated_at": "2026-12-22T19:46:39Z",
       "starred_at": "2026-05-13T20:21:40Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "Rust 编写的开源编程智能体，可在终端、网页和桌面端调用任意模型。"
     },
     {
       "id": 1118601518,
@@ -2088,7 +2153,8 @@
       "updated_at": "2026-12-22T20:38:04Z",
       "starred_at": "2026-05-06T00:53:02Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "把 Claude、OpenAI、Gemini 等订阅统一接入成 API 的中转服务，支持多人拼车共享。"
     },
     {
       "id": 1024554267,
@@ -2114,14 +2180,15 @@
         "openai"
       ],
       "language": "Python",
-      "stars": 275472,
+      "stars": 275473,
       "forks": 63036,
       "archived": false,
       "license": "NOASSERTION",
-      "updated_at": "2026-12-22T21:09:27Z",
+      "updated_at": "2026-12-22T21:10:52Z",
       "starred_at": "2026-05-03T18:12:09Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "一个可长期陪伴并持续成长的个人 AI 智能体框架，支持接入多种大模型。"
     },
     {
       "id": 1052046818,
@@ -2151,7 +2218,8 @@
       "updated_at": "2026-12-18T02:57:19Z",
       "starred_at": "2026-04-24T20:05:21Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "多智能体协作开发框架，编排多个 AI 编程 CLI 按流程自动执行任务。"
     },
     {
       "id": 952688112,
@@ -2173,7 +2241,8 @@
       "updated_at": "2026-12-22T20:34:39Z",
       "starred_at": "2026-04-15T14:02:32Z",
       "category": "Developer Tools",
-      "subcategory": "Testing"
+      "subcategory": "Testing",
+      "summary_zh": "Playwright 的 MCP 服务器，让 AI 智能体能通过协议驱动浏览器做自动化测试。"
     },
     {
       "id": 1170363031,
@@ -2192,7 +2261,8 @@
       "updated_at": "2026-12-22T06:15:38Z",
       "starred_at": "2026-04-11T18:34:53Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "用 Python 开发的 Windows 灵动岛桌面组件，在屏幕上显示通知与状态信息。"
     },
     {
       "id": 872119017,
@@ -2225,14 +2295,15 @@
         "xpath"
       ],
       "language": "Python",
-      "stars": 110264,
+      "stars": 110265,
       "forks": 11640,
       "archived": false,
       "license": "BSD-3-Clause",
-      "updated_at": "2026-12-22T20:55:37Z",
+      "updated_at": "2026-12-22T21:16:48Z",
       "starred_at": "2026-04-08T09:28:49Z",
       "category": "Data Engineering",
-      "subcategory": "Data Pipeline"
+      "subcategory": "Data Pipeline",
+      "summary_zh": "Python 网页抓取框架，从单次请求到大规模爬取都能处理，带反爬应对能力。"
     },
     {
       "id": 1065059442,
@@ -2272,7 +2343,8 @@
       "updated_at": "2026-12-22T21:08:23Z",
       "starred_at": "2026-04-07T07:00:45Z",
       "category": "Security",
-      "subcategory": "Penetration Testing"
+      "subcategory": "Penetration Testing",
+      "summary_zh": "面向 Web 应用和 API 的 AI 渗透测试工具，分析源码找攻击面并实际利用漏洞加以验证。"
     },
     {
       "id": 1127793756,
@@ -2305,7 +2377,8 @@
       "updated_at": "2026-12-22T17:52:10Z",
       "starred_at": "2026-04-03T21:23:32Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "多模型协作工作流引擎，一条命令编排多个 AI 编程助手分工完成任务。"
     },
     {
       "id": 501076474,
@@ -2324,7 +2397,8 @@
       "updated_at": "2026-12-21T02:27:47Z",
       "starred_at": "2026-04-03T14:03:58Z",
       "category": "DevOps & Infrastructure",
-      "subcategory": "Monitoring"
+      "subcategory": "Monitoring",
+      "summary_zh": "多功能 Linux 服务器终端面板，集成 WebSSH、文件管理和远程桌面。"
     },
     {
       "id": 1197021090,
@@ -2336,14 +2410,15 @@
       "homepage": "",
       "topics": [],
       "language": "Rust",
-      "stars": 194180,
+      "stars": 194179,
       "forks": 106495,
       "archived": false,
       "license": "MIT",
-      "updated_at": "2026-12-22T20:52:34Z",
+      "updated_at": "2026-12-22T21:11:58Z",
       "starred_at": "2026-04-02T20:27:36Z",
       "category": "Developer Tools",
-      "subcategory": "Code Editor / IDE"
+      "subcategory": "Code Editor / IDE",
+      "summary_zh": "由 AI 智能体全程开发维护的 Rust 项目，展示无人工干预的智能体协作开发方式。"
     },
     {
       "id": 1175538883,
@@ -2372,7 +2447,8 @@
       "updated_at": "2026-12-22T20:43:47Z",
       "starred_at": "2026-04-02T20:08:25Z",
       "category": "Web Development",
-      "subcategory": "Web Performance"
+      "subcategory": "Web Performance",
+      "summary_zh": "快速准确的文本测量与排版库，处理换行、遮挡等复杂文字布局问题。"
     },
     {
       "id": 1117497732,
@@ -2397,7 +2473,8 @@
       "updated_at": "2026-12-19T10:36:38Z",
       "starred_at": "2026-03-30T20:23:34Z",
       "category": "AI / Machine Learning",
-      "subcategory": "LLM / Chat"
+      "subcategory": "LLM / Chat",
+      "summary_zh": "把 Cursor 免费接口转成 OpenAI 与 Anthropic 兼容格式的代理服务。"
     },
     {
       "id": 1118873905,
@@ -2430,7 +2507,8 @@
       "updated_at": "2026-12-21T04:55:39Z",
       "starred_at": "2026-03-30T11:02:40Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "轻量定时任务管理面板，支持多语言脚本的动态安装、版本切换和定时执行。"
     },
     {
       "id": 1149707767,
@@ -2449,7 +2527,8 @@
       "updated_at": "2026-12-22T20:19:06Z",
       "starred_at": "2026-03-25T15:38:59Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "小巧快速、可随处部署的自动化智能体工具，用于处理日常重复任务。"
     },
     {
       "id": 1128123594,
@@ -2474,14 +2553,15 @@
         "vector-database"
       ],
       "language": "Python",
-      "stars": 43968,
+      "stars": 43969,
       "forks": 3752,
       "archived": false,
       "license": "AGPL-3.0",
-      "updated_at": "2026-12-22T21:04:40Z",
+      "updated_at": "2026-12-22T21:16:07Z",
       "starred_at": "2026-03-23T09:49:12Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "面向 AI 智能体的上下文数据库，统一管理记忆、知识检索和技能，并能自我演进。"
     },
     {
       "id": 218686763,
@@ -2515,7 +2595,8 @@
       "updated_at": "2026-12-22T15:56:45Z",
       "starred_at": "2026-03-20T21:46:06Z",
       "category": "Networking & Protocol",
-      "subcategory": "Proxy & Gateway"
+      "subcategory": "Proxy & Gateway",
+      "summary_zh": "在 Clash、Quantumult X 等不同代理客户端的订阅格式之间互相转换的工具。"
     },
     {
       "id": 1174820787,
@@ -2534,7 +2615,8 @@
       "updated_at": "2026-12-22T20:49:38Z",
       "starred_at": "2026-03-20T17:35:29Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "让 AI 智能体在单卡 GPU 上自动开展 nanochat 训练研究，自动迭代实验。"
     },
     {
       "id": 862104721,
@@ -2563,7 +2645,8 @@
       "updated_at": "2026-12-22T18:00:20Z",
       "starred_at": "2026-03-20T15:11:49Z",
       "category": "Networking & Protocol",
-      "subcategory": "Proxy & Gateway"
+      "subcategory": "Proxy & Gateway",
+      "summary_zh": "Shadowrocket 的配色与配置分享，方便快速套用代理规则和外观设置。"
     },
     {
       "id": 1184391618,
@@ -2582,7 +2665,8 @@
       "updated_at": "2026-12-22T04:14:50Z",
       "starred_at": "2026-03-19T19:01:50Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "多智能体协作框架，一条命令组建 Agent 团队自动分工完成任务。"
     },
     {
       "id": 1048065319,
@@ -2622,7 +2706,8 @@
       "updated_at": "2026-12-22T21:01:02Z",
       "starred_at": "2026-03-18T18:50:31Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "为 AI 编程智能体提供跨会话持久记忆，自动压缩保存上下文并在后续会话中注入相关内容。"
     },
     {
       "id": 230885748,
@@ -2659,7 +2744,8 @@
       "updated_at": "2026-12-22T19:51:51Z",
       "starred_at": "2026-03-16T20:41:54Z",
       "category": "Security",
-      "subcategory": "Auth & Identity"
+      "subcategory": "Auth & Identity",
+      "summary_zh": "自托管身份认证平台，为多个应用提供统一登录、单点登录和权限管理。"
     },
     {
       "id": 75785240,
@@ -2699,7 +2785,8 @@
       "updated_at": "2026-12-22T19:56:24Z",
       "starred_at": "2026-03-16T19:10:21Z",
       "category": "Security",
-      "subcategory": "Auth & Identity"
+      "subcategory": "Auth & Identity",
+      "summary_zh": "单点登录与多因素认证门户，为自建 Web 应用统一加一层登录保护。"
     },
     {
       "id": 114938943,
@@ -2721,7 +2808,8 @@
       "updated_at": "2026-12-22T20:30:51Z",
       "starred_at": "2026-03-16T16:58:54Z",
       "category": "Networking & Protocol",
-      "subcategory": "Proxy & Gateway"
+      "subcategory": "Proxy & Gateway",
+      "summary_zh": "带网页界面的 Nginx 反向代理管理工具，以 Docker 容器方式部署运维。"
     },
     {
       "id": 1140586914,
@@ -2740,7 +2828,8 @@
       "updated_at": "2026-12-19T09:10:27Z",
       "starred_at": "2026-03-16T16:34:12Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "管理 GPT 团队账号并自动发送邀请的工具，简化多人共享订阅的成员维护。"
     },
     {
       "id": 1145022970,
@@ -2780,7 +2869,8 @@
       "updated_at": "2026-12-22T20:51:45Z",
       "starred_at": "2026-03-16T08:29:24Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "开源 AI 短剧和漫剧制作平台，集成剧本、分镜、角色资产与图文视频生成。"
     },
     {
       "id": 1062458369,
@@ -2808,7 +2898,8 @@
       "updated_at": "2026-12-22T19:55:22Z",
       "starred_at": "2026-03-15T19:12:06Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "页面内 GUI 智能体，用自然语言指令直接操控网页界面完成操作。"
     },
     {
       "id": 1156956890,
@@ -2841,7 +2932,8 @@
       "updated_at": "2026-12-22T19:51:12Z",
       "starred_at": "2026-03-14T18:29:40Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "轻量快速的个人 AI 助手基础设施，可部署在任意系统和平台上自主运行。"
     },
     {
       "id": 1176011916,
@@ -2853,14 +2945,15 @@
       "homepage": "https://clianything.cc/",
       "topics": [],
       "language": "Python",
-      "stars": 75343,
+      "stars": 75345,
       "forks": 6806,
       "archived": false,
       "license": "Apache-2.0",
-      "updated_at": "2026-12-22T20:56:32Z",
+      "updated_at": "2026-12-22T21:14:27Z",
       "starred_at": "2026-03-11T09:36:38Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "把各类软件改造成可被 AI 助手调用的命令行工具的框架与工具集。"
     },
     {
       "id": 566931318,
@@ -2894,7 +2987,8 @@
       "updated_at": "2026-12-22T18:39:45Z",
       "starred_at": "2026-03-10T09:56:51Z",
       "category": "Data Engineering",
-      "subcategory": "Data Pipeline"
+      "subcategory": "Data Pipeline",
+      "summary_zh": "可直连访问的电视广播台标图标库及相关工具，支持 IPv4 和 IPv6 双栈。"
     },
     {
       "id": 558188628,
@@ -2919,7 +3013,8 @@
       "updated_at": "2026-12-22T14:03:39Z",
       "starred_at": "2026-03-10T03:48:57Z",
       "category": "Networking & Protocol",
-      "subcategory": "Proxy & Gateway"
+      "subcategory": "Proxy & Gateway",
+      "summary_zh": "面向 AI 应用的云原生 API 网关，统一管理模型接口的接入与流量。"
     },
     {
       "id": 1012087571,
@@ -2947,7 +3042,8 @@
       "updated_at": "2026-12-22T21:03:33Z",
       "starred_at": "2026-03-07T21:08:45Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "把多家编程智能体的订阅额度包装成兼容 OpenAI 等格式的 API 服务供调用。"
     },
     {
       "id": 1164494894,
@@ -2966,7 +3062,8 @@
       "updated_at": "2026-12-22T10:14:59Z",
       "starred_at": "2026-03-05T19:27:39Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "让智能体免 API 令牌调用 Claude、ChatGPT、Gemini 等主流模型的方案合集。"
     },
     {
       "id": 1164402667,
@@ -2985,7 +3082,8 @@
       "updated_at": "2026-12-22T17:20:56Z",
       "starred_at": "2026-03-05T14:16:41Z",
       "category": "Learning Resource",
-      "subcategory": "Awesome List"
+      "subcategory": "Awesome List",
+      "summary_zh": "每日汇总多个来源的 AI 生态动态，自动生成中英双语简报。"
     },
     {
       "id": 896924279,
@@ -3016,7 +3114,8 @@
       "updated_at": "2026-12-22T19:22:52Z",
       "starred_at": "2026-03-04T14:46:49Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "自托管的 AI 虚拟伙伴，支持实时语音聊天、Live2D 形象，还能陪玩 Minecraft 等游戏。"
     },
     {
       "id": 575865240,
@@ -3053,7 +3152,8 @@
       "updated_at": "2026-12-22T21:01:53Z",
       "starred_at": "2026-03-02T19:21:41Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "AI 智能体开发框架，可接入多种聊天平台、模型和插件打造聊天机器人。"
     },
     {
       "id": 1147094660,
@@ -3093,7 +3193,8 @@
       "updated_at": "2026-12-22T20:27:46Z",
       "starred_at": "2026-02-21T02:38:18Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "轻量开源个人 AI 助手框架，可接入聊天平台处理日常任务。"
     },
     {
       "id": 1103012935,
@@ -3113,14 +3214,15 @@
         "personal"
       ],
       "language": "TypeScript",
-      "stars": 396627,
-      "forks": 83252,
+      "stars": 396628,
+      "forks": 83254,
       "archived": false,
       "license": "MIT",
-      "updated_at": "2026-12-22T21:04:42Z",
+      "updated_at": "2026-12-22T21:11:30Z",
       "starred_at": "2026-02-11T17:21:01Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "跨操作系统、跨平台的个人 AI 助手，可在本地运行并实际执行各类任务。"
     },
     {
       "id": 680196753,
@@ -3143,7 +3245,8 @@
       "updated_at": "2026-12-22T16:45:28Z",
       "starred_at": "2026-02-07T18:21:47Z",
       "category": "Game Development",
-      "subcategory": "Game Tool"
+      "subcategory": "Game Tool",
+      "summary_zh": "《崩坏：星穹铁道》开源自动化助手，自动处理日常任务，解放重复操作。"
     },
     {
       "id": 169529567,
@@ -3162,7 +3265,8 @@
       "updated_at": "2026-12-22T16:07:06Z",
       "starred_at": "2025-12-23T18:56:07Z",
       "category": "Learning Resource",
-      "subcategory": "Tutorial"
+      "subcategory": "Tutorial",
+      "summary_zh": "为优秀 Chrome 插件编写中文使用说明书的合集，帮用户发现和上手好用的扩展。"
     },
     {
       "id": 1099755141,
@@ -3181,7 +3285,8 @@
       "updated_at": "2026-12-22T04:04:31Z",
       "starred_at": "2025-12-10T21:15:33Z",
       "category": "Web Development",
-      "subcategory": "Web Performance"
+      "subcategory": "Web Performance",
+      "summary_zh": "生成自定义 Cloudflare 错误页面的小工具，可做出带状态指示的报错页。"
     },
     {
       "id": 974186260,
@@ -3221,7 +3326,8 @@
       "updated_at": "2026-12-22T19:02:03Z",
       "starred_at": "2025-12-05T11:29:04Z",
       "category": "Data Engineering",
-      "subcategory": "Data Visualization"
+      "subcategory": "Data Visualization",
+      "summary_zh": "AI 舆情与热点监控工具，聚合多平台热榜和 RSS，筛选分析后推送到手机。"
     },
     {
       "id": 253222599,
@@ -3252,7 +3358,8 @@
       "updated_at": "2026-12-22T20:40:01Z",
       "starred_at": "2025-12-04T18:10:52Z",
       "category": "Developer Tools",
-      "subcategory": "Code Quality"
+      "subcategory": "Code Quality",
+      "summary_zh": "在线开发者工具箱，集合编码转换、格式化等常用小工具，打开网页就能用。"
     },
     {
       "id": 881900964,
@@ -3275,7 +3382,8 @@
       "updated_at": "2026-12-22T09:57:23Z",
       "starred_at": "2025-11-14T19:05:55Z",
       "category": "DevOps & Infrastructure",
-      "subcategory": "Cloud Platform"
+      "subcategory": "Cloud Platform",
+      "summary_zh": "甲骨文云可视化管理助手，支持多租户批量抢机、实例配置和流量查询等功能。"
     },
     {
       "id": 1000524955,
@@ -3299,7 +3407,8 @@
       "updated_at": "2026-12-22T16:47:17Z",
       "starred_at": "2025-10-27T17:35:48Z",
       "category": "Productivity & Utility",
-      "subcategory": "File Management"
+      "subcategory": "File Management",
+      "summary_zh": "聚合阿里云盘、百度网盘等多种存储的文件列表与管理程序，可统一浏览和下载。"
     },
     {
       "id": 455229168,
@@ -3329,13 +3438,14 @@
       ],
       "language": "TypeScript",
       "stars": 123594,
-      "forks": 8041,
+      "forks": 8042,
       "archived": false,
       "license": "AGPL-3.0",
       "updated_at": "2026-12-22T21:07:17Z",
       "starred_at": "2025-10-21T17:14:46Z",
       "category": "Productivity & Utility",
-      "subcategory": "File Management"
+      "subcategory": "File Management",
+      "summary_zh": "可自托管的高性能照片与视频管理方案，是 Google 相册的开源替代，支持移动端备份。"
     },
     {
       "id": 914777672,
@@ -3360,7 +3470,8 @@
       "updated_at": "2026-12-22T14:50:39Z",
       "starred_at": "2025-10-09T14:01:56Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "Telegram 消息转发工具，支持多源转发、关键词过滤、正则替换和多平台推送。"
     },
     {
       "id": 776636720,
@@ -3383,7 +3494,8 @@
       "updated_at": "2026-12-22T15:02:21Z",
       "starred_at": "2025-09-30T11:48:53Z",
       "category": "DevOps & Infrastructure",
-      "subcategory": "Container & K8s"
+      "subcategory": "Container & K8s",
+      "summary_zh": "Docker Desktop 汉化包，为 Windows 和 Mac 版客户端提供中文界面。"
     },
     {
       "id": 984862298,
@@ -3411,7 +3523,8 @@
       "updated_at": "2026-12-22T20:01:10Z",
       "starred_at": "2025-09-28T12:11:53Z",
       "category": "Game Development",
-      "subcategory": "Game Tool"
+      "subcategory": "Game Tool",
+      "summary_zh": "开源游戏变速工具，可调节 PC 游戏的运行速度。"
     },
     {
       "id": 784788673,
@@ -3430,7 +3543,8 @@
       "updated_at": "2026-12-22T13:12:19Z",
       "starred_at": "2025-09-19T06:24:39Z",
       "category": "Learning Resource",
-      "subcategory": "Tutorial"
+      "subcategory": "Tutorial",
+      "summary_zh": "按老乡鸡菜品溯源报告整理出的家常菜谱合集，照着做能在家复刻其菜品。"
     },
     {
       "id": 619521008,
@@ -3466,7 +3580,8 @@
       "updated_at": "2026-12-22T17:48:53Z",
       "starred_at": "2025-07-16T10:48:39Z",
       "category": "AI / Machine Learning",
-      "subcategory": "Audio & Speech"
+      "subcategory": "Audio & Speech",
+      "summary_zh": "检索式语音转换工具的网页界面，用十分钟以内语音数据即可训练变声模型。"
     },
     {
       "id": 723337478,
@@ -3485,7 +3600,8 @@
       "updated_at": "2026-12-22T18:42:10Z",
       "starred_at": "2025-06-25T18:00:46Z",
       "category": "Networking & Protocol",
-      "subcategory": "Proxy & Gateway"
+      "subcategory": "Proxy & Gateway",
+      "summary_zh": "开源 IP-KVM 方案，可通过网络远程控制电脑的键盘、鼠标和画面。"
     },
     {
       "id": 127769231,
@@ -3524,7 +3640,8 @@
       "updated_at": "2026-12-22T18:23:53Z",
       "starred_at": "2025-06-11T18:04:38Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "把各类网站内容转换成 RSS 订阅源的服务，让不支持订阅的站点也能用阅读器追踪。"
     },
     {
       "id": 999940838,
@@ -3543,7 +3660,8 @@
       "updated_at": "2026-12-12T12:40:01Z",
       "starred_at": "2025-06-11T08:58:04Z",
       "category": "Productivity & Utility",
-      "subcategory": "File Management"
+      "subcategory": "File Management",
+      "summary_zh": "网盘文件列表程序的旧仓库，现已迁移到同组织的 OpenList 项目继续维护。"
     },
     {
       "id": 644508095,
@@ -3567,7 +3685,8 @@
       "updated_at": "2026-12-22T14:56:44Z",
       "starred_at": "2025-05-13T17:56:00Z",
       "category": "Developer Tools",
-      "subcategory": "CLI Tool"
+      "subcategory": "CLI Tool",
+      "summary_zh": "跨平台可视化路由追踪工具，把网络路径和延迟以图形方式呈现出来。"
     },
     {
       "id": 966040543,
@@ -3586,7 +3705,8 @@
       "updated_at": "2026-12-01T11:17:20Z",
       "starred_at": "2025-04-23T14:21:56Z",
       "category": "DevOps & Infrastructure",
-      "subcategory": "Container & K8s"
+      "subcategory": "Container & K8s",
+      "summary_zh": "兼容 v0 和 v1 的 Argo 哪吒探针客户端，适合在容器环境中部署监控。"
     },
     {
       "id": 750678695,
@@ -3615,7 +3735,8 @@
       "updated_at": "2026-12-22T17:35:09Z",
       "starred_at": "2025-04-14T15:20:21Z",
       "category": "AI / Machine Learning",
-      "subcategory": "Fine-tuning"
+      "subcategory": "Fine-tuning",
+      "summary_zh": "用聊天记录微调大模型，打造说话风格像本人的 AI 数字分身。"
     },
     {
       "id": 939125243,
@@ -3637,7 +3758,8 @@
       "updated_at": "2026-12-22T10:19:54Z",
       "starred_at": "2025-04-11T13:45:43Z",
       "category": "Web Development",
-      "subcategory": "Full-stack"
+      "subcategory": "Full-stack",
+      "summary_zh": "可自托管的现代化图片服务系统，用于图片的上传、管理和分发。"
     },
     {
       "id": 961357433,
@@ -3664,7 +3786,8 @@
       "updated_at": "2026-12-22T17:29:51Z",
       "starred_at": "2025-04-09T14:34:16Z",
       "category": "Media & Entertainment",
-      "subcategory": "Video & Streaming"
+      "subcategory": "Video & Streaming",
+      "summary_zh": "可快速自建的影视聚合站点，支持 Docker 等方式一键部署在线看片。"
     },
     {
       "id": 831745006,
@@ -3692,7 +3815,8 @@
       "updated_at": "2026-12-22T14:16:06Z",
       "starred_at": "2025-03-30T11:09:23Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "B 站直播录制工具，支持自动切片、弹幕与字幕渲染并投稿，低配置机器也能运行。"
     },
     {
       "id": 622576337,
@@ -3721,7 +3845,8 @@
       "updated_at": "2026-12-22T18:29:11Z",
       "starred_at": "2025-03-24T05:11:37Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "访问禁漫天堂的 Python 接口和下载器，可抓取并下载漫画内容。"
     },
     {
       "id": 500719319,
@@ -3740,7 +3865,8 @@
       "updated_at": "2026-12-22T21:01:07Z",
       "starred_at": "2025-03-22T15:23:14Z",
       "category": "Mobile Development",
-      "subcategory": "Android"
+      "subcategory": "Android",
+      "summary_zh": "安卓端基于规则的代理隧道客户端，支持分流规则和多种代理协议。"
     },
     {
       "id": 896164593,
@@ -3759,7 +3885,8 @@
       "updated_at": "2026-12-17T04:37:57Z",
       "starred_at": "2025-02-16T16:20:19Z",
       "category": "DevOps & Infrastructure",
-      "subcategory": "Monitoring"
+      "subcategory": "Monitoring",
+      "summary_zh": "哪吒服务器监控面板的衍生版本，用于监控多台服务器的运行状态。"
     },
     {
       "id": 541147441,
@@ -3785,7 +3912,8 @@
       "updated_at": "2026-12-22T08:12:11Z",
       "starred_at": "2025-02-05T18:28:25Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "多模型聊天机器人框架，可接入 Gemini、ChatGPT 等，带成语接龙、天气、新闻和定时任务。"
     },
     {
       "id": 611590239,
@@ -3814,7 +3942,8 @@
       "updated_at": "2026-12-05T00:28:41Z",
       "starred_at": "2025-02-02T20:42:43Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "基于 Python 的 Telegram 机器人，用于通过聊天操作 AList 文件服务。"
     },
     {
       "id": 254832799,
@@ -3851,7 +3980,8 @@
       "updated_at": "2026-12-22T20:21:54Z",
       "starred_at": "2025-01-04T00:55:17Z",
       "category": "Security",
-      "subcategory": "Penetration Testing"
+      "subcategory": "Penetration Testing",
+      "summary_zh": "把众多渗透测试工具整合到一个菜单里的安全工具合集，方便统一调用。"
     },
     {
       "id": 875567075,
@@ -3870,7 +4000,8 @@
       "updated_at": "2026-08-18T12:58:00Z",
       "starred_at": "2024-12-21T07:43:33Z",
       "category": "Web Development",
-      "subcategory": "Full-stack"
+      "subcategory": "Full-stack",
+      "summary_zh": "PHP 编写的仿站工具，可把目标网站整站抓取下来做本地镜像。"
     },
     {
       "id": 485134435,
@@ -3899,7 +4030,8 @@
       "updated_at": "2026-12-21T03:39:53Z",
       "starred_at": "2024-11-30T11:25:31Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "可定制的家庭服务器导航主页，集中管理 Docker 容器和自建服务入口。"
     },
     {
       "id": 831066597,
@@ -3933,7 +4065,8 @@
       "updated_at": "2026-12-22T17:40:43Z",
       "starred_at": "2024-11-28T14:34:44Z",
       "category": "Web Development",
-      "subcategory": "Full-stack"
+      "subcategory": "Full-stack",
+      "summary_zh": "基于 Cloudflare 的无服务器文件托管方案，可做图床、文件存储和个人云盘。"
     },
     {
       "id": 91789769,
@@ -3954,7 +4087,8 @@
       "updated_at": "2026-12-20T10:29:20Z",
       "starred_at": "2024-10-29T18:14:06Z",
       "category": "DevOps & Infrastructure",
-      "subcategory": "Container & K8s"
+      "subcategory": "Container & K8s",
+      "summary_zh": "qBittorrent 的 Docker 镜像，用于在容器中快速部署 BT 下载服务并远程管理。"
     },
     {
       "id": 3299208,
@@ -3981,7 +4115,8 @@
       "updated_at": "2026-12-22T20:30:01Z",
       "starred_at": "2024-10-17T15:29:33Z",
       "category": "Productivity & Utility",
-      "subcategory": "File Management"
+      "subcategory": "File Management",
+      "summary_zh": "跨平台多媒体播放器，支持几乎所有音视频格式，免费开源。"
     },
     {
       "id": 514299377,
@@ -4000,7 +4135,8 @@
       "updated_at": "2026-12-17T04:38:22Z",
       "starred_at": "2024-10-02T15:20:05Z",
       "category": "Web Development",
-      "subcategory": "Full-stack"
+      "subcategory": "Full-stack",
+      "summary_zh": "基于 Cloudflare Worker 和 KV 的短链接服务，支持自定义短链、二维码，还能当记事本和图床用。"
     },
     {
       "id": 410210509,
@@ -4022,7 +4158,8 @@
       "updated_at": "2026-12-20T17:09:11Z",
       "starred_at": "2024-10-02T14:40:01Z",
       "category": "Web Development",
-      "subcategory": "Static Site"
+      "subcategory": "Static Site",
+      "summary_zh": "个人主页模板源码，适合搭建展示个人信息和链接的单页网站。"
     },
     {
       "id": 784101359,
@@ -4041,7 +4178,8 @@
       "updated_at": "2026-12-21T16:18:18Z",
       "starred_at": "2024-09-10T15:00:24Z",
       "category": "Productivity & Utility",
-      "subcategory": "File Management"
+      "subcategory": "File Management",
+      "summary_zh": "利用 Discord 做图床和文件分享的工具，方便上传图片并生成外链。"
     },
     {
       "id": 224896494,
@@ -4065,7 +4203,8 @@
       "updated_at": "2026-12-22T21:05:25Z",
       "starred_at": "2024-08-31T01:10:23Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "自建视频下载服务，为 yt-dlp 提供网页界面，下载 YouTube 等站点视频。"
     },
     {
       "id": 777721566,
@@ -4089,7 +4228,8 @@
       "updated_at": "2026-12-22T18:30:13Z",
       "starred_at": "2024-07-18T07:42:12Z",
       "category": "Developer Tools",
-      "subcategory": "Bot Framework"
+      "subcategory": "Bot Framework",
+      "summary_zh": "基于 QQ 协议的机器人框架，实现 OneBot 11 接口供上层程序调用。"
     },
     {
       "id": 739684851,
@@ -4108,7 +4248,8 @@
       "updated_at": "2026-12-21T09:01:32Z",
       "starred_at": "2024-07-15T16:31:55Z",
       "category": "Networking & Protocol",
-      "subcategory": "Proxy & Gateway"
+      "subcategory": "Proxy & Gateway",
+      "summary_zh": "frp 内网穿透的多节点网页管理面板，集中管理服务端与客户端配置。"
     },
     {
       "id": 745612559,
@@ -4144,7 +4285,8 @@
       "updated_at": "2026-12-22T20:47:58Z",
       "starred_at": "2024-06-29T19:52:39Z",
       "category": "Networking & Protocol",
-      "subcategory": "Proxy & Gateway"
+      "subcategory": "Proxy & Gateway",
+      "summary_zh": "Cloudflare Worker 代理订阅面板，生成 VLESS、Trojan、Warp 等节点配置。"
     },
     {
       "id": 641504477,
@@ -4165,7 +4307,8 @@
       "updated_at": "2026-12-22T01:22:45Z",
       "starred_at": "2024-06-24T18:24:00Z",
       "category": "Game Development",
-      "subcategory": "Game Tool"
+      "subcategory": "Game Tool",
+      "summary_zh": "《崩坏：星穹铁道》自动化脚本，可自动完成日常任务和重复刷取。"
     },
     {
       "id": 720768308,
@@ -4184,7 +4327,8 @@
       "updated_at": "2026-12-21T02:40:54Z",
       "starred_at": "2024-06-19T17:50:51Z",
       "category": "Developer Tools",
-      "subcategory": "Code Quality"
+      "subcategory": "Code Quality",
+      "summary_zh": "多开管理多个 Chrome 浏览器实例的开源工具，方便隔离不同账号环境。"
     },
     {
       "id": 776622024,
@@ -4210,7 +4354,8 @@
       "updated_at": "2026-12-19T21:48:29Z",
       "starred_at": "2024-05-26T14:54:54Z",
       "category": "Productivity & Utility",
-      "subcategory": "File Management"
+      "subcategory": "File Management",
+      "summary_zh": "基于 Cloudflare Workers 与 Pages 的无服务器图床、视频床和文件托管服务。"
     },
     {
       "id": 785129076,
@@ -4250,7 +4395,8 @@
       "updated_at": "2026-12-22T20:19:04Z",
       "starred_at": "2024-05-25T10:41:49Z",
       "category": "Networking & Protocol",
-      "subcategory": "Proxy & Gateway"
+      "subcategory": "Proxy & Gateway",
+      "summary_zh": "非官方 Cloudflare WARP 桌面客户端，支持 Windows、Mac 和 Linux。"
     },
     {
       "id": 774682866,
@@ -4269,7 +4415,8 @@
       "updated_at": "2026-12-22T19:33:59Z",
       "starred_at": "2024-05-04T00:44:49Z",
       "category": "AI / Machine Learning",
-      "subcategory": "Computer Vision"
+      "subcategory": "Computer Vision",
+      "summary_zh": "基于扩散模型的虚拟试衣研究项目，把衣服图像合成到真人照片上看上身效果。"
     },
     {
       "id": 716412370,
@@ -4301,7 +4448,8 @@
       "updated_at": "2026-12-22T18:01:00Z",
       "starred_at": "2024-05-03T09:59:28Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "服务器和 NAS 的导航面板，也可作浏览器主页，集中管理自托管服务入口。"
     },
     {
       "id": 528313152,
@@ -4328,7 +4476,8 @@
       "updated_at": "2026-12-22T18:40:09Z",
       "starred_at": "2024-05-03T09:56:41Z",
       "category": "Web Development",
-      "subcategory": "Static Site"
+      "subcategory": "Static Site",
+      "summary_zh": "可高度自定义的自托管导航主页，可整合 Docker 容器和各类服务的 API 状态。"
     },
     {
       "id": 279739423,
@@ -4367,7 +4516,8 @@
       "updated_at": "2026-12-21T18:42:39Z",
       "starred_at": "2024-04-30T00:55:27Z",
       "category": "Web Development",
-      "subcategory": "Static Site"
+      "subcategory": "Static Site",
+      "summary_zh": "WordPress 自适应主题，支持深浅色模式、无刷新加载和第三方登录。"
     },
     {
       "id": 134953788,
@@ -4389,7 +4539,8 @@
       "updated_at": "2026-12-22T03:23:47Z",
       "starred_at": "2024-04-29T16:42:59Z",
       "category": "Web Development",
-      "subcategory": "Static Site"
+      "subcategory": "Static Site",
+      "summary_zh": "WordPress 博客主题，界面清新，适合个人博客搭建和内容展示。"
     },
     {
       "id": 462051277,
@@ -4418,7 +4569,8 @@
       "updated_at": "2026-12-22T08:45:02Z",
       "starred_at": "2024-04-02T20:55:50Z",
       "category": "Productivity & Utility",
-      "subcategory": "File Management"
+      "subcategory": "File Management",
+      "summary_zh": "可自建的图床分享服务，类似 Imgur，内置图片格式转换功能。"
     },
     {
       "id": 490518419,
@@ -4444,7 +4596,8 @@
       "updated_at": "2026-12-18T04:53:52Z",
       "starred_at": "2024-03-15T18:23:39Z",
       "category": "Web Development",
-      "subcategory": "Static Site"
+      "subcategory": "Static Site",
+      "summary_zh": "一款简洁的 Hexo 博客主题，支持多种评论系统，适合个人静态博客使用。"
     },
     {
       "id": 532278422,
@@ -4466,7 +4619,8 @@
       "updated_at": "2026-12-02T15:15:26Z",
       "starred_at": "2024-03-15T18:23:04Z",
       "category": "Web Development",
-      "subcategory": "Static Site"
+      "subcategory": "Static Site",
+      "summary_zh": "Hexo 博客主题，界面清新，适合搭建个人静态博客站点。"
     },
     {
       "id": 11180687,
@@ -4493,7 +4647,8 @@
       "updated_at": "2026-12-22T16:44:15Z",
       "starred_at": "2024-03-08T19:29:33Z",
       "category": "Web Development",
-      "subcategory": "Static Site"
+      "subcategory": "Static Site",
+      "summary_zh": "用 Go 写的静态网站生成器，构建速度快，常用于博客和文档站点。"
     },
     {
       "id": 289457038,
@@ -4517,7 +4672,8 @@
       "updated_at": "2026-12-22T16:04:10Z",
       "starred_at": "2024-03-03T19:49:44Z",
       "category": "Web Development",
-      "subcategory": "UI Component Library"
+      "subcategory": "UI Component Library",
+      "summary_zh": "卡片式 Hugo 博客主题，为写作者提供清爽的文章排版与导航布局。"
     },
     {
       "id": 718741813,
@@ -4536,7 +4692,8 @@
       "updated_at": "2026-12-22T20:48:14Z",
       "starred_at": "2024-03-02T17:51:05Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "把网页截图转换成 HTML、Tailwind、React 或 Vue 前端代码的 AI 工具。"
     },
     {
       "id": 736322676,
@@ -4561,7 +4718,8 @@
       "updated_at": "2026-12-22T19:52:45Z",
       "starred_at": "2024-02-29T01:54:40Z",
       "category": "Networking & Protocol",
-      "subcategory": "Proxy & Gateway"
+      "subcategory": "Proxy & Gateway",
+      "summary_zh": "基于 Cloudflare 的多功能代理面板，支持 VLESS、Trojan 等协议部署。"
     },
     {
       "id": 192521247,
@@ -4585,7 +4743,8 @@
       "updated_at": "2026-12-22T10:58:47Z",
       "starred_at": "2024-02-27T15:26:24Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "中国常用号码黄页数据，导入通讯录后可优化 iOS 和安卓的来电与短信识别界面。"
     },
     {
       "id": 756611765,
@@ -4615,7 +4774,8 @@
       "updated_at": "2026-12-22T14:22:28Z",
       "starred_at": "2024-02-17T16:41:12Z",
       "category": "Networking & Protocol",
-      "subcategory": "Proxy & Gateway"
+      "subcategory": "Proxy & Gateway",
+      "summary_zh": "为 sing-box 内核打造的代理管理面板，图形化配置多种代理协议。"
     },
     {
       "id": 612519947,
@@ -4644,7 +4804,8 @@
       "updated_at": "2026-12-22T12:15:13Z",
       "starred_at": "2024-02-13T18:36:46Z",
       "category": "Productivity & Utility",
-      "subcategory": "File Management"
+      "subcategory": "File Management",
+      "summary_zh": "本地音乐文件标签编辑器，可修改元数据并自动刮削补全歌曲信息。"
     },
     {
       "id": 136730491,
@@ -4663,7 +4824,8 @@
       "updated_at": "2026-12-19T16:23:54Z",
       "starred_at": "2024-02-10T18:55:28Z",
       "category": "Security",
-      "subcategory": "Network Security"
+      "subcategory": "Network Security",
+      "summary_zh": "基于 Tor 网络自动更换出口 IP 地址的小工具。"
     },
     {
       "id": 48610662,
@@ -4701,7 +4863,8 @@
       "updated_at": "2026-12-22T21:08:46Z",
       "starred_at": "2024-02-08T13:35:05Z",
       "category": "DevOps & Infrastructure",
-      "subcategory": "Infrastructure as Code"
+      "subcategory": "Infrastructure as Code",
+      "summary_zh": "纯 Shell 编写的 ACME 客户端，自动申请和续期 SSL/TLS 证书。"
     },
     {
       "id": 612344730,
@@ -4732,14 +4895,15 @@
         "webui"
       ],
       "language": "TypeScript",
-      "stars": 88979,
+      "stars": 88980,
       "forks": 58159,
       "archived": false,
       "license": "MIT",
-      "updated_at": "2026-12-22T18:32:01Z",
+      "updated_at": "2026-12-22T21:16:14Z",
       "starred_at": "2024-02-03T03:11:23Z",
       "category": "AI / Machine Learning",
-      "subcategory": "LLM / Chat"
+      "subcategory": "LLM / Chat",
+      "summary_zh": "跨平台 AI 聊天客户端，一个界面接入 GPT、Claude、Gemini 等众多模型。"
     },
     {
       "id": 743140652,
@@ -4767,7 +4931,8 @@
       "updated_at": "2026-12-22T20:00:49Z",
       "starred_at": "2024-01-26T22:15:40Z",
       "category": "DevOps & Infrastructure",
-      "subcategory": "Container & K8s"
+      "subcategory": "Container & K8s",
+      "summary_zh": "在 Docker 容器里运行 Windows 系统，方便快速搭一个隔离的 Windows 环境。"
     },
     {
       "id": 599735720,
@@ -4807,7 +4972,8 @@
       "updated_at": "2026-12-22T20:09:09Z",
       "starred_at": "2024-01-14T18:42:57Z",
       "category": "Networking & Protocol",
-      "subcategory": "Proxy & Gateway"
+      "subcategory": "Proxy & Gateway",
+      "summary_zh": "多协议多用户代理面板，支持 VLESS、Trojan、Shadowsocks、Hysteria 等协议管理。"
     },
     {
       "id": 321682465,
@@ -4844,7 +5010,8 @@
       "updated_at": "2026-12-22T18:19:30Z",
       "starred_at": "2023-12-28T19:35:49Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "跨平台 Steam 工具箱，提供网络加速、账号管理等常用辅助功能。"
     },
     {
       "id": 88327406,
@@ -4873,7 +5040,8 @@
       "updated_at": "2026-12-22T14:10:39Z",
       "starred_at": "2023-12-24T18:46:52Z",
       "category": "System Programming",
-      "subcategory": "Memory Management"
+      "subcategory": "Memory Management",
+      "summary_zh": "支持多种算法的 CPU 与 GPU 挖矿程序，主要用于门罗币等加密货币挖矿。"
     },
     {
       "id": 89062439,
@@ -4900,7 +5068,8 @@
       "updated_at": "2026-12-17T11:25:51Z",
       "starred_at": "2023-12-20T17:02:43Z",
       "category": "DevOps & Infrastructure",
-      "subcategory": "Container & K8s"
+      "subcategory": "Container & K8s",
+      "summary_zh": "用 Docker 一键搭建 Nginx、PHP、MySQL、Redis 的 LNMP 网站运行环境。"
     },
     {
       "id": 351740849,
@@ -4919,7 +5088,8 @@
       "updated_at": "2026-12-08T08:57:32Z",
       "starred_at": "2023-12-17T08:35:27Z",
       "category": "Security",
-      "subcategory": "Network Security"
+      "subcategory": "Network Security",
+      "summary_zh": "利用 Cloudflare Workers 绕过 Cloudflare 机器人防护的脚本方案。"
     },
     {
       "id": 683560668,
@@ -4945,7 +5115,8 @@
       "updated_at": "2026-12-22T19:54:28Z",
       "starred_at": "2023-12-14T18:40:43Z",
       "category": "Game Development",
-      "subcategory": "Game Tool"
+      "subcategory": "Game Tool",
+      "summary_zh": "原神自动化辅助工具，支持自动拾取、钓鱼、刷本、采集等日常操作。"
     },
     {
       "id": 531976789,
@@ -4964,7 +5135,8 @@
       "updated_at": "2026-12-22T20:52:43Z",
       "starred_at": "2023-12-12T20:33:38Z",
       "category": "Mobile Development",
-      "subcategory": "iOS"
+      "subcategory": "iOS",
+      "summary_zh": "利用漏洞在未越狱 iOS 上永久安装 IPA 应用，可赋予任意权限与根级辅助功能。"
     },
     {
       "id": 460350689,
@@ -4983,7 +5155,8 @@
       "updated_at": "2026-12-22T12:39:30Z",
       "starred_at": "2023-12-12T12:54:26Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "个人自动化脚本合集，收录日常任务的脚本工具。"
     },
     {
       "id": 642160545,
@@ -5002,7 +5175,8 @@
       "updated_at": "2026-12-17T00:55:10Z",
       "starred_at": "2023-12-10T20:34:26Z",
       "category": "Networking & Protocol",
-      "subcategory": "Proxy & Gateway"
+      "subcategory": "Proxy & Gateway",
+      "summary_zh": "适用于 Quantumult X、Surge、Loon 等代理工具的脚本合集。"
     },
     {
       "id": 695395757,
@@ -5021,7 +5195,8 @@
       "updated_at": "2026-09-13T03:07:29Z",
       "starred_at": "2023-12-01T06:57:31Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "引导微信跳转支付宝领取赏金红包的脚本，在安卓端起跳转引导作用。"
     },
     {
       "id": 330909490,
@@ -5048,7 +5223,8 @@
       "updated_at": "2026-12-22T16:07:09Z",
       "starred_at": "2023-11-29T17:58:47Z",
       "category": "Data Engineering",
-      "subcategory": "Data Pipeline"
+      "subcategory": "Data Pipeline",
+      "summary_zh": "抖音作品批量下载工具，支持去水印下载主页作品、喜欢、收藏、图文和音频。"
     },
     {
       "id": 612781022,
@@ -5067,7 +5243,8 @@
       "updated_at": "2026-12-22T15:46:38Z",
       "starred_at": "2023-11-23T16:28:13Z",
       "category": "Developer Tools",
-      "subcategory": "Code Editor / IDE"
+      "subcategory": "Code Editor / IDE",
+      "summary_zh": "内置 AI 辅助的编程编辑器，可用自然语言生成、修改和理解代码。"
     },
     {
       "id": 682083168,
@@ -5091,7 +5268,8 @@
       "updated_at": "2026-12-11T23:55:16Z",
       "starred_at": "2023-11-17T21:09:16Z",
       "category": "DevOps & Infrastructure",
-      "subcategory": "Container & K8s"
+      "subcategory": "Container & K8s",
+      "summary_zh": "一键部署脚本与镜像合集，支持多种容器平台，含代理节点查看和 Minecraft 服务器搭建。"
     },
     {
       "id": 717285974,
@@ -5110,7 +5288,8 @@
       "updated_at": "2026-12-05T07:59:50Z",
       "starred_at": "2023-11-15T21:29:55Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "基于腾讯云函数的自动化工具，自动续期 EUserv 免费 IPv6 服务器，避免忘记续期被回收。"
     },
     {
       "id": 175366155,
@@ -5145,7 +5324,8 @@
       "updated_at": "2026-12-22T06:10:42Z",
       "starred_at": "2023-11-14T18:26:15Z",
       "category": "Learning Resource",
-      "subcategory": "Tutorial"
+      "subcategory": "Tutorial",
+      "summary_zh": "面向新手的 Python 爬虫示例集，涵盖淘宝、微信、豆瓣等多个网站的抓取方法。"
     },
     {
       "id": 689246563,
@@ -5164,7 +5344,8 @@
       "updated_at": "2026-11-13T07:07:48Z",
       "starred_at": "2023-11-13T10:18:44Z",
       "category": "AI / Machine Learning",
-      "subcategory": "LLM / Chat"
+      "subcategory": "LLM / Chat",
+      "summary_zh": "用 Go 与 Vue3 实现的 ChatGPT、Midjourney 对话程序，可自行部署使用。"
     },
     {
       "id": 265011647,
@@ -5194,7 +5375,8 @@
       "updated_at": "2026-06-17T18:41:01Z",
       "starred_at": "2023-10-18T19:42:32Z",
       "category": "DevOps & Infrastructure",
-      "subcategory": "Container & K8s"
+      "subcategory": "Container & K8s",
+      "summary_zh": "内置 Chromium 桌面和网页 VNC 的 Docker 镜像，可在服务器上远程使用浏览器。"
     },
     {
       "id": 501535202,
@@ -5234,7 +5416,8 @@
       "updated_at": "2026-12-22T15:17:14Z",
       "starred_at": "2023-10-18T17:22:40Z",
       "category": "DevOps & Infrastructure",
-      "subcategory": "Monitoring"
+      "subcategory": "Monitoring",
+      "summary_zh": "VPS 服务器综合测评脚本，一键检测硬件、网络与流媒体解锁等各项指标。"
     },
     {
       "id": 269336148,
@@ -5264,7 +5447,8 @@
       "updated_at": "2026-12-22T16:41:52Z",
       "starred_at": "2023-10-17T06:42:11Z",
       "category": "DevOps & Infrastructure",
-      "subcategory": "Container & K8s"
+      "subcategory": "Container & K8s",
+      "summary_zh": "在 Docker 容器里运行 macOS 虚拟机的方案，可用于持续集成与安全研究。"
     },
     {
       "id": 600809430,
@@ -5288,7 +5472,8 @@
       "updated_at": "2026-12-22T07:15:33Z",
       "starred_at": "2023-10-17T06:40:57Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "阿里云盘每日签到脚本，支持在青龙面板中定时自动运行领取奖励。"
     },
     {
       "id": 131143048,
@@ -5316,7 +5501,8 @@
       "updated_at": "2026-12-21T08:54:33Z",
       "starred_at": "2023-10-15T17:01:38Z",
       "category": "Web Development",
-      "subcategory": "Static Site"
+      "subcategory": "Static Site",
+      "summary_zh": "轻量级网址导航站模板，用于整理和展示常用网站链接，方便快速访问。"
     },
     {
       "id": 276008164,
@@ -5335,7 +5521,8 @@
       "updated_at": "2026-12-22T16:43:11Z",
       "starred_at": "2023-10-07T13:50:01Z",
       "category": "Networking & Protocol",
-      "subcategory": "Proxy & Gateway"
+      "subcategory": "Proxy & Gateway",
+      "summary_zh": "iOS 代理分流规则、重写规则与脚本合集，适配主流代理客户端。"
     },
     {
       "id": 320770960,
@@ -5354,7 +5541,8 @@
       "updated_at": "2026-09-04T07:27:24Z",
       "starred_at": "2023-10-04T19:12:26Z",
       "category": "Security",
-      "subcategory": "Network Security"
+      "subcategory": "Network Security",
+      "summary_zh": "网络防御资源合集，含垃圾 IP 与 ASN 名单及各类防火墙规则。"
     },
     {
       "id": 685984512,
@@ -5379,7 +5567,8 @@
       "updated_at": "2026-12-22T16:16:26Z",
       "starred_at": "2023-10-03T06:35:54Z",
       "category": "AI / Machine Learning",
-      "subcategory": "Computer Vision"
+      "subcategory": "Computer Vision",
+      "summary_zh": "视频修复模型，可去除视频中的物体和水印，并补全被遮挡的画面内容。"
     },
     {
       "id": 38029983,
@@ -5402,7 +5591,8 @@
       "updated_at": "2026-12-17T11:15:41Z",
       "starred_at": "2023-09-05T10:03:04Z",
       "category": "Programming Language",
-      "subcategory": "Language Tool"
+      "subcategory": "Language Tool",
+      "summary_zh": "Telegram 机器人 API 的 Go 语言封装库，方便用 Go 开发聊天机器人。"
     },
     {
       "id": 616875238,
@@ -5429,7 +5619,8 @@
       "updated_at": "2026-12-15T10:50:55Z",
       "starred_at": "2023-08-25T15:07:07Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "多平台聊天机器人应用端，支持 QQ、微信、Telegram、Discord 等多个协议接入。"
     },
     {
       "id": 405856817,
@@ -5469,7 +5660,8 @@
       "updated_at": "2026-12-22T17:35:52Z",
       "starred_at": "2023-08-11T13:58:52Z",
       "category": "Mobile Development",
-      "subcategory": "Cross-platform"
+      "subcategory": "Cross-platform",
+      "summary_zh": "跨平台服务器管理应用，支持 SSH、SFTP、Docker 和 Proxmox 等的监控与运维。"
     },
     {
       "id": 469051838,
@@ -5505,7 +5697,8 @@
       "updated_at": "2026-12-22T09:37:18Z",
       "starred_at": "2023-08-08T21:15:06Z",
       "category": "Networking & Protocol",
-      "subcategory": "Proxy & Gateway"
+      "subcategory": "Proxy & Gateway",
+      "summary_zh": "轻量 Xray 代理管理面板，同一端口支持多协议多用户，可用 Telegram 机器人管理。"
     },
     {
       "id": 219897009,
@@ -5545,7 +5738,8 @@
       "updated_at": "2026-12-22T20:19:37Z",
       "starred_at": "2023-08-03T02:48:59Z",
       "category": "Networking & Protocol",
-      "subcategory": "Proxy & Gateway"
+      "subcategory": "Proxy & Gateway",
+      "summary_zh": "代理服务一键部署脚本，集成 Xray、sing-box、Hysteria2 等多种协议。"
     },
     {
       "id": 334695943,
@@ -5564,7 +5758,8 @@
       "updated_at": "2026-11-19T22:07:08Z",
       "starred_at": "2023-07-29T18:23:56Z",
       "category": "DevOps & Infrastructure",
-      "subcategory": "Monitoring"
+      "subcategory": "Monitoring",
+      "summary_zh": "用 TypeScript 写的服务器监控面板，集中查看多台服务器的运行状态。"
     },
     {
       "id": 649662864,
@@ -5590,7 +5785,8 @@
       "updated_at": "2026-12-22T15:10:24Z",
       "starred_at": "2023-07-27T14:04:42Z",
       "category": "Developer Tools",
-      "subcategory": "Debugging"
+      "subcategory": "Debugging",
+      "summary_zh": "开源的 HTTP 与 HTTPS 抓包调试工具，全平台可用，类似 Charles 和 Fiddler。"
     },
     {
       "id": 576247474,
@@ -5617,7 +5813,8 @@
       "updated_at": "2026-12-22T08:12:12Z",
       "starred_at": "2023-07-26T15:02:14Z",
       "category": "Productivity & Utility",
-      "subcategory": "File Management"
+      "subcategory": "File Management",
+      "summary_zh": "匿名口令分享文本和文件的小工具，像取快递一样凭口令领取文件。"
     },
     {
       "id": 267249156,
@@ -5636,7 +5833,8 @@
       "updated_at": "2026-11-02T17:19:59Z",
       "starred_at": "2023-07-25T13:43:44Z",
       "category": "Web Development",
-      "subcategory": "Backend Framework"
+      "subcategory": "Backend Framework",
+      "summary_zh": "Cloudflare Workers 脚本合集，收录可直接部署到边缘网络的实用小工具。"
     },
     {
       "id": 375002401,
@@ -5660,7 +5858,8 @@
       "updated_at": "2026-12-22T09:56:47Z",
       "starred_at": "2023-07-24T21:23:32Z",
       "category": "DevOps & Infrastructure",
-      "subcategory": "Container & K8s"
+      "subcategory": "Container & K8s",
+      "summary_zh": "收集整理常用软件与服务的 Dockerfile 和 Compose 配置，方便直接拿来部署自托管服务。"
     },
     {
       "id": 436896788,
@@ -5679,7 +5878,8 @@
       "updated_at": "2026-12-22T13:34:47Z",
       "starred_at": "2023-07-24T18:48:18Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "iStoreOS 第三方插件包合集，提供多平台路由器固件的扩展插件下载。"
     },
     {
       "id": 123458551,
@@ -5698,7 +5898,8 @@
       "updated_at": "2026-12-22T18:31:55Z",
       "starred_at": "2023-07-22T06:03:10Z",
       "category": "Learning Resource",
-      "subcategory": "Tutorial"
+      "subcategory": "Tutorial",
+      "summary_zh": "Python 学习教程，用一百天的内容带新手从入门进阶到熟练掌握。"
     },
     {
       "id": 183216119,
@@ -5719,7 +5920,8 @@
       "updated_at": "2026-12-09T22:44:11Z",
       "starred_at": "2023-07-22T05:51:46Z",
       "category": "DevOps & Infrastructure",
-      "subcategory": "Infrastructure as Code"
+      "subcategory": "Infrastructure as Code",
+      "summary_zh": "在通用 Linux 系统上安装 Home Assistant 监督版的安装脚本。"
     },
     {
       "id": 317263628,
@@ -5759,7 +5961,8 @@
       "updated_at": "2026-12-22T12:10:19Z",
       "starred_at": "2023-07-22T05:41:52Z",
       "category": "System Programming",
-      "subcategory": "Embedded"
+      "subcategory": "Embedded",
+      "summary_zh": "让晶晨、全志、瑞芯微等盒子设备运行 OpenWrt 路由系统的固件与脚本。"
     },
     {
       "id": 102578345,
@@ -5784,7 +5987,8 @@
       "updated_at": "2026-12-22T16:50:39Z",
       "starred_at": "2023-07-12T16:06:30Z",
       "category": "System Programming",
-      "subcategory": "Embedded"
+      "subcategory": "Embedded",
+      "summary_zh": "Lean 维护的 OpenWrt 固件源码分支，面向路由器等嵌入式设备编译定制系统。"
     },
     {
       "id": 510767086,
@@ -5803,7 +6007,8 @@
       "updated_at": "2026-12-22T15:18:23Z",
       "starred_at": "2023-07-06T18:10:47Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "GitHub Desktop 的汉化工具，支持 Windows、Mac 和 Linux 三个平台。"
     },
     {
       "id": 2476162,
@@ -5842,7 +6047,8 @@
       "updated_at": "2026-12-22T20:00:37Z",
       "starred_at": "2023-07-03T14:48:43Z",
       "category": "Security",
-      "subcategory": "Network Security"
+      "subcategory": "Network Security",
+      "summary_zh": "自动封禁多次登录失败的 IP 地址，防范 SSH 等服务的暴力破解攻击。"
     },
     {
       "id": 408083942,
@@ -5877,7 +6083,8 @@
       "updated_at": "2026-12-22T17:48:08Z",
       "starred_at": "2023-07-02T19:21:14Z",
       "category": "System Programming",
-      "subcategory": "Embedded"
+      "subcategory": "Embedded",
+      "summary_zh": "让晶晨、全志、瑞芯微等电视盒子与开发板运行 Armbian 系统的固件与脚本。"
     },
     {
       "id": 401299493,
@@ -5896,7 +6103,8 @@
       "updated_at": "2026-12-22T07:16:37Z",
       "starred_at": "2023-07-01T21:05:56Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "可扩展的跨平台机器人框架，内置 JavaScript 插件系统和交互能力。"
     },
     {
       "id": 173534948,
@@ -5915,7 +6123,8 @@
       "updated_at": "2026-12-16T14:17:46Z",
       "starred_at": "2023-06-17T22:06:57Z",
       "category": "Web Development",
-      "subcategory": "API & REST"
+      "subcategory": "API & REST",
+      "summary_zh": "免费 API 接口合集，涵盖一言、必应每日一图、快递查询、视频解析、音乐等常用接口。"
     },
     {
       "id": 122756988,
@@ -5938,7 +6147,8 @@
       "updated_at": "2026-12-01T02:37:09Z",
       "starred_at": "2023-06-16T14:04:04Z",
       "category": "Web Development",
-      "subcategory": "UI Component Library"
+      "subcategory": "UI Component Library",
+      "summary_zh": "B 站看板娘 Live2D 模型合集，可把动态角色挂到网页或博客上展示。"
     },
     {
       "id": 140525341,
@@ -5960,7 +6170,8 @@
       "updated_at": "2026-12-22T14:14:39Z",
       "starred_at": "2023-06-16T13:17:11Z",
       "category": "Web Development",
-      "subcategory": "UI Component Library"
+      "subcategory": "UI Component Library",
+      "summary_zh": "给网页添加 Live2D 看板娘的插件，可嵌入任意网站作为互动装饰。"
     },
     {
       "id": 522158088,
@@ -5997,7 +6208,8 @@
       "updated_at": "2026-12-22T19:50:40Z",
       "starred_at": "2023-05-31T17:43:44Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "开源个人 AI 助手框架，支持任务规划、工具调用、记忆和多渠道接入。"
     },
     {
       "id": 622838119,
@@ -6023,7 +6235,8 @@
       "updated_at": "2026-12-07T19:24:08Z",
       "starred_at": "2023-05-22T17:43:19Z",
       "category": "AI / Machine Learning",
-      "subcategory": "Computer Vision"
+      "subcategory": "Computer Vision",
+      "summary_zh": "在 Colab 上部署 Stable Diffusion 网页版的笔记本，预装常用插件与配置。"
     },
     {
       "id": 633458648,
@@ -6042,7 +6255,8 @@
       "updated_at": "2026-12-16T04:08:43Z",
       "starred_at": "2023-05-21T10:49:54Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "一个带语音交互的 AI 数字生命助手服务端，尝试让语音助手更像活人。"
     },
     {
       "id": 442427936,
@@ -6070,7 +6284,8 @@
       "updated_at": "2026-12-17T13:22:44Z",
       "starred_at": "2023-05-21T08:10:52Z",
       "category": "Data Engineering",
-      "subcategory": "Data Pipeline"
+      "subcategory": "Data Pipeline",
+      "summary_zh": "Python 网络爬虫实战合集，涵盖视频、音乐、小说、壁纸等各类站点的抓取脚本。"
     },
     {
       "id": 527419347,
@@ -6089,7 +6304,8 @@
       "updated_at": "2026-12-22T20:50:36Z",
       "starred_at": "2023-05-20T14:32:16Z",
       "category": "AI / Machine Learning",
-      "subcategory": "Audio & Speech"
+      "subcategory": "Audio & Speech",
+      "summary_zh": "实时变声工具，把说话声音即时转换成其他音色，用于直播和语音聊天。"
     },
     {
       "id": 445206625,
@@ -6111,7 +6327,8 @@
       "updated_at": "2026-12-21T18:50:56Z",
       "starred_at": "2023-05-17T19:37:53Z",
       "category": "AI / Machine Learning",
-      "subcategory": "Computer Vision"
+      "subcategory": "Computer Vision",
+      "summary_zh": "把通用验证码识别库封装成 API 服务的最简项目，支持 Docker 部署。"
     },
     {
       "id": 598368986,
@@ -6133,7 +6350,8 @@
       "updated_at": "2026-12-22T13:45:52Z",
       "starred_at": "2023-05-14T16:24:10Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "米游社自动化脚本，自动完成社区签到和每日任务，领取原神等游戏奖励。"
     },
     {
       "id": 183727139,
@@ -6152,7 +6370,8 @@
       "updated_at": "2026-12-21T18:03:11Z",
       "starred_at": "2023-05-03T06:36:30Z",
       "category": "Networking & Protocol",
-      "subcategory": "Proxy & Gateway"
+      "subcategory": "Proxy & Gateway",
+      "summary_zh": "Quantumult X 的配置与脚本合集，用于代理分流规则、重写和日常网络调试。"
     },
     {
       "id": 201620232,
@@ -6171,7 +6390,8 @@
       "updated_at": "2026-11-17T10:34:59Z",
       "starred_at": "2023-05-03T06:34:03Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "AutoJs 脚本框架，改 JSON 配置即可自定义手机自动化操作流程。"
     },
     {
       "id": 466742234,
@@ -6190,7 +6410,8 @@
       "updated_at": "2026-12-22T10:40:32Z",
       "starred_at": "2023-04-20T11:27:14Z",
       "category": "Networking & Protocol",
-      "subcategory": "Proxy & Gateway"
+      "subcategory": "Proxy & Gateway",
+      "summary_zh": "Cloudflare IP 扫描工具，用于批量检测并筛选可用的 Cloudflare 节点 IP。"
     },
     {
       "id": 138679609,
@@ -6209,7 +6430,8 @@
       "updated_at": "2026-12-22T12:30:18Z",
       "starred_at": "2023-04-08T06:59:00Z",
       "category": "DevOps & Infrastructure",
-      "subcategory": "Monitoring"
+      "subcategory": "Monitoring",
+      "summary_zh": "多服务器云探针面板，集中监控多台机器的在线状态和资源占用情况。"
     },
     {
       "id": 400724065,
@@ -6231,7 +6453,8 @@
       "updated_at": "2026-12-21T15:32:24Z",
       "starred_at": "2023-04-06T14:21:59Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "自动化托管签到系统，支持 B 站、米游社等平台的每日签到任务。"
     },
     {
       "id": 614258120,
@@ -6258,7 +6481,8 @@
       "updated_at": "2026-12-22T18:07:02Z",
       "starred_at": "2023-03-21T14:20:02Z",
       "category": "AI / Machine Learning",
-      "subcategory": "LLM / Chat"
+      "subcategory": "LLM / Chat",
+      "summary_zh": "浏览器扩展，把 ChatGPT 深度集成进网页，划词即可提问和翻译。"
     },
     {
       "id": 350532920,
@@ -6277,7 +6501,8 @@
       "updated_at": "2026-05-05T11:26:33Z",
       "starred_at": "2023-02-07T14:36:36Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "汇总多位作者的代理工具脚本与规则合集，多用于签到解锁等自动化场景。"
     },
     {
       "id": 272520216,
@@ -6302,7 +6527,8 @@
       "updated_at": "2026-11-20T12:21:20Z",
       "starred_at": "2023-02-07T14:35:39Z",
       "category": "Networking & Protocol",
-      "subcategory": "Proxy & Gateway"
+      "subcategory": "Proxy & Gateway",
+      "summary_zh": "面向 Surge、Quantumult X、Loon、Stash 等代理工具的脚本合集。"
     },
     {
       "id": 439211693,
@@ -6333,7 +6559,8 @@
       "updated_at": "2026-12-22T07:39:04Z",
       "starred_at": "2023-01-23T19:01:04Z",
       "category": "AI / Machine Learning",
-      "subcategory": "Audio & Speech"
+      "subcategory": "Audio & Speech",
+      "summary_zh": "基于浅层扩散机制的歌声合成模型，可根据乐谱和歌词生成演唱音频，也支持语音合成。"
     },
     {
       "id": 572362914,
@@ -6352,7 +6579,8 @@
       "updated_at": "2026-12-18T05:06:39Z",
       "starred_at": "2022-12-28T14:43:50Z",
       "category": "AI / Machine Learning",
-      "subcategory": "LLM / Chat"
+      "subcategory": "LLM / Chat",
+      "summary_zh": "基于微调语言模型和微信接入的反诈聊天机器人，用于模拟对话识别诈骗话术。"
     },
     {
       "id": 312470066,
@@ -6371,7 +6599,8 @@
       "updated_at": "2026-12-21T01:53:12Z",
       "starred_at": "2022-11-18T23:35:44Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "QQ 机器人框架 HoshinoBot 的插件索引，汇总各插件的来源与说明方便查找安装。"
     },
     {
       "id": 537506017,
@@ -6390,7 +6619,8 @@
       "updated_at": "2026-10-17T01:20:40Z",
       "starred_at": "2022-11-18T14:01:13Z",
       "category": "Networking & Protocol",
-      "subcategory": "Proxy & Gateway"
+      "subcategory": "Proxy & Gateway",
+      "summary_zh": "Quantumult X 代理客户端相关的配置与脚本资源合集。"
     },
     {
       "id": 548110410,
@@ -6409,7 +6639,8 @@
       "updated_at": "2025-02-09T23:52:33Z",
       "starred_at": "2022-10-12T14:11:03Z",
       "category": "Web Development",
-      "subcategory": "Frontend Framework"
+      "subcategory": "Frontend Framework",
+      "summary_zh": "用 Vue 写的一个 NovelAI 泄露模型前端界面，结构简单、功能简陋。"
     },
     {
       "id": 527591471,
@@ -6445,7 +6676,8 @@
       "updated_at": "2026-12-22T20:54:54Z",
       "starred_at": "2022-10-11T14:11:36Z",
       "category": "AI / Machine Learning",
-      "subcategory": "Computer Vision"
+      "subcategory": "Computer Vision",
+      "summary_zh": "Stable Diffusion 的网页操作界面，用于文生图、图生图等 AI 绘画任务。"
     },
     {
       "id": 268676851,
@@ -6468,7 +6700,8 @@
       "updated_at": "2026-12-22T12:39:19Z",
       "starred_at": "2022-10-04T12:40:38Z",
       "category": "Networking & Protocol",
-      "subcategory": "Proxy & Gateway"
+      "subcategory": "Proxy & Gateway",
+      "summary_zh": "iOS 上无需拔卡解锁 TikTok 地区限制的脚本，支持切换地区与正常使用各项功能。"
     },
     {
       "id": 337594329,
@@ -6505,7 +6738,8 @@
       "updated_at": "2026-12-22T16:29:13Z",
       "starred_at": "2022-09-27T06:23:06Z",
       "category": "Mobile Development",
-      "subcategory": "Android"
+      "subcategory": "Android",
+      "summary_zh": "安卓短信转发应用，可监控短信、来电与通知并按规则转发到钉钉、飞书、邮箱等渠道。"
     },
     {
       "id": 366352205,
@@ -6536,7 +6770,8 @@
       "updated_at": "2026-12-15T08:10:44Z",
       "starred_at": "2022-09-23T18:06:30Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "京东活动自动化脚本合集，可在青龙面板等环境中定时运行签到领豆任务。"
     },
     {
       "id": 77145066,
@@ -6576,7 +6811,8 @@
       "updated_at": "2026-12-22T19:23:11Z",
       "starred_at": "2022-09-05T18:11:40Z",
       "category": "DevOps & Infrastructure",
-      "subcategory": "Container & K8s"
+      "subcategory": "Container & K8s",
+      "summary_zh": "在 Docker 中运行安卓模拟器，支持远程画面、录屏和 AI 智能体接入。"
     },
     {
       "id": 299634373,
@@ -6601,7 +6837,8 @@
       "updated_at": "2026-12-22T14:08:52Z",
       "starred_at": "2022-08-29T03:05:54Z",
       "category": "Developer Tools",
-      "subcategory": "Code Quality"
+      "subcategory": "Code Quality",
+      "summary_zh": "作者自用的油猴脚本合集，包含 GitHub、Steam 等网站的功能增强脚本。"
     },
     {
       "id": 291485614,
@@ -6626,7 +6863,8 @@
       "updated_at": "2026-12-22T20:19:39Z",
       "starred_at": "2022-08-20T15:10:06Z",
       "category": "Networking & Protocol",
-      "subcategory": "Proxy & Gateway"
+      "subcategory": "Proxy & Gateway",
+      "summary_zh": "测试 Cloudflare CDN 节点延迟和下载速度，帮你挑出最快的自选 IP。"
     },
     {
       "id": 521102341,
@@ -6645,7 +6883,8 @@
       "updated_at": "2026-12-17T00:04:21Z",
       "starred_at": "2022-08-11T12:11:11Z",
       "category": "AI / Machine Learning",
-      "subcategory": "Computer Vision"
+      "subcategory": "Computer Vision",
+      "summary_zh": "基于深度学习的 Pixiv 图片爬虫，能按个人偏好学习并筛选高质量作品自动抓取。"
     },
     {
       "id": 152349224,
@@ -6672,7 +6911,8 @@
       "updated_at": "2026-12-22T17:04:31Z",
       "starred_at": "2022-08-08T17:40:13Z",
       "category": "Learning Resource",
-      "subcategory": "Tutorial"
+      "subcategory": "Tutorial",
+      "summary_zh": "微信小程序和小游戏源码案例库，收录一百多个可参考的完整示例项目。"
     },
     {
       "id": 442899006,
@@ -6691,7 +6931,8 @@
       "updated_at": "2026-11-12T02:53:57Z",
       "starred_at": "2022-07-26T15:19:21Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "个人 AI 助理 autMan，连接 QQ、微信等通讯软件，可编排自动化任务、定时脚本与购物返利。"
     },
     {
       "id": 397618589,
@@ -6716,7 +6957,8 @@
       "updated_at": "2026-12-22T08:12:09Z",
       "starred_at": "2022-07-26T12:07:20Z",
       "category": "Networking & Protocol",
-      "subcategory": "Proxy & Gateway"
+      "subcategory": "Proxy & Gateway",
+      "summary_zh": "把阿里云盘挂载为 WebDAV 服务，方便在其他设备和应用中访问云盘文件。"
     },
     {
       "id": 58028038,
@@ -6740,7 +6982,8 @@
       "updated_at": "2026-12-22T20:41:59Z",
       "starred_at": "2022-07-22T05:45:49Z",
       "category": "Learning Resource",
-      "subcategory": "Awesome List"
+      "subcategory": "Awesome List",
+      "summary_zh": "定期分享有趣、适合入门的 GitHub 开源项目，帮助新手发现值得一试的仓库。"
     },
     {
       "id": 216103835,
@@ -6764,13 +7007,14 @@
       ],
       "language": "Go",
       "stars": 15989,
-      "forks": 1622,
+      "forks": 1623,
       "archived": false,
       "license": "AGPL-3.0",
       "updated_at": "2026-12-22T14:17:01Z",
       "starred_at": "2022-06-20T16:07:32Z",
       "category": "Networking & Protocol",
-      "subcategory": "Proxy & Gateway"
+      "subcategory": "Proxy & Gateway",
+      "summary_zh": "基于 Xray 内核的代理客户端，提供网页管理界面，支持 Linux 等系统的全局透明代理。"
     },
     {
       "id": 67702184,
@@ -6789,7 +7033,8 @@
       "updated_at": "2026-12-22T18:15:49Z",
       "starred_at": "2022-06-07T01:06:52Z",
       "category": "Mobile Development",
-      "subcategory": "Android"
+      "subcategory": "Android",
+      "summary_zh": "安卓系统修改框架，提供 root 权限管理和模块化系统改动，是玩机刷机的常用工具。"
     },
     {
       "id": 245083161,
@@ -6808,7 +7053,8 @@
       "updated_at": "2026-12-16T10:49:02Z",
       "starred_at": "2022-06-02T13:33:36Z",
       "category": "Networking & Protocol",
-      "subcategory": "Proxy & Gateway"
+      "subcategory": "Proxy & Gateway",
+      "summary_zh": "用 Go 编写的网络服务器项目，提供基础的网络服务与连接处理能力。"
     },
     {
       "id": 268046281,
@@ -6827,7 +7073,8 @@
       "updated_at": "2026-12-22T09:43:20Z",
       "starred_at": "2022-05-28T07:22:29Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "双十一天猫、淘宝和京东活动任务的一键完成工具，电脑端运行，支持安卓与鸿蒙设备。"
     },
     {
       "id": 230281568,
@@ -6848,7 +7095,8 @@
       "updated_at": "2026-12-21T20:18:13Z",
       "starred_at": "2022-05-28T06:50:37Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "BoxJs 脚本合集，为代理工具提供脚本配置管理和持久化数据支持。"
     },
     {
       "id": 302564167,
@@ -6873,7 +7121,8 @@
       "updated_at": "2026-12-17T15:58:35Z",
       "starred_at": "2022-05-28T06:43:00Z",
       "category": "Mobile Development",
-      "subcategory": "iOS"
+      "subcategory": "iOS",
+      "summary_zh": "iOS 桌面小组件的开发框架与脚本合集，提供教程和现成组件脚本，方便定制主屏幕。"
     },
     {
       "id": 111205328,
@@ -6896,7 +7145,8 @@
       "updated_at": "2026-12-22T18:26:40Z",
       "starred_at": "2022-05-27T02:46:33Z",
       "category": "Networking & Protocol",
-      "subcategory": "Proxy & Gateway"
+      "subcategory": "Proxy & Gateway",
+      "summary_zh": "V2Ray 服务端一键安装与管理脚本，简化代理节点的部署和日常维护。"
     },
     {
       "id": 481590617,
@@ -6915,7 +7165,8 @@
       "updated_at": "2026-12-14T23:37:01Z",
       "starred_at": "2022-05-23T16:02:07Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "青龙面板环境变量的提交管理中间件，支持第三方手动或半自动上传变量。"
     },
     {
       "id": 262975445,
@@ -6940,7 +7191,8 @@
       "updated_at": "2026-12-22T13:40:24Z",
       "starred_at": "2022-05-19T17:52:54Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "基于 HAR 文件的 HTTP 请求定时执行框架，可把抓包请求变成自动签到等定时任务。"
     },
     {
       "id": 366900616,
@@ -6966,7 +7218,8 @@
       "updated_at": "2026-12-10T19:51:23Z",
       "starred_at": "2022-04-18T06:48:30Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "运行在 QQ 里的原神助手机器人，提供游戏数据查询等常用功能。"
     },
     {
       "id": 289605524,
@@ -7000,7 +7253,8 @@
       "updated_at": "2026-12-22T05:47:06Z",
       "starred_at": "2022-04-16T05:52:32Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "跨平台 Python 异步聊天机器人框架，可对接 QQ、钉钉、飞书等多个平台。"
     },
     {
       "id": 391984199,
@@ -7028,7 +7282,8 @@
       "updated_at": "2026-12-19T14:03:18Z",
       "starred_at": "2022-04-16T05:52:14Z",
       "category": "AI / Machine Learning",
-      "subcategory": "AI Agent"
+      "subcategory": "AI Agent",
+      "summary_zh": "原神机器人插件，支持 QQ、微信、Telegram 等多平台，提供游戏数据查询等功能。"
     },
     {
       "id": 397956433,
@@ -7047,7 +7302,8 @@
       "updated_at": "2026-12-01T01:04:17Z",
       "starred_at": "2022-04-09T11:43:54Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "网易云音乐自动化脚本，自动签到并完成音乐人任务。"
     },
     {
       "id": 175189399,
@@ -7066,7 +7322,8 @@
       "updated_at": "2026-12-20T20:47:24Z",
       "starred_at": "2022-02-07T11:14:42Z",
       "category": "Productivity & Utility",
-      "subcategory": "Automation"
+      "subcategory": "Automation",
+      "summary_zh": "安卓签到脚本合集，自动完成京东、淘宝、支付宝等应用的每日签到。"
     }
   ]
 }

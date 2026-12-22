@@ -22,6 +22,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 DATA_FILE = ROOT / "docs" / "data" / "stars.json"
 OVERRIDES_FILE = Path(__file__).resolve().parent / "classifications.json"
+SUMMARIES_FILE = Path(__file__).resolve().parent / "summaries.json"
 
 GITHUB_USER = os.environ.get("GITHUB_USER", "SuzukiRenz")
 GITHUB_TOKEN = os.environ.get("GITHUB_TOKEN", "")
@@ -168,6 +169,7 @@ def parse_repo(item):
         "starred_at": item.get("starred_at", ""),
         "category": None,
         "subcategory": None,
+        "summary_zh": "",
     }
 
 
@@ -184,6 +186,11 @@ def main():
         for name, pair in load_json(OVERRIDES_FILE, {}).items()
         if not name.startswith("_") and isinstance(pair, list) and len(pair) == 2
     }
+    summaries = {
+        name.lower(): text
+        for name, text in load_json(SUMMARIES_FILE, {}).items()
+        if not name.startswith("_") and isinstance(text, str) and text.strip()
+    }
     existing_data = load_json(DATA_FILE, {})
     existing = {r["id"]: r for r in existing_data.get("repos", [])}
 
@@ -194,6 +201,8 @@ def main():
     stats = {"override": 0, "kept": 0, "rules": 0, "uncategorized": 0}
     for repo in repos:
         old = existing.get(repo["id"], {})
+        repo["summary_zh"] = (summaries.get(repo["full_name"].lower())
+                              or old.get("summary_zh") or "")
         if not repo["starred_at"]:
             repo["starred_at"] = old.get("starred_at", "")
         override = overrides.get(repo["full_name"].lower())
@@ -234,6 +243,8 @@ def main():
     new_ids = {r["id"] for r in repos} - set(existing)
     removed = len(set(existing) - {r["id"] for r in repos})
     print(f"[差异] 新增 {len(new_ids)} · 移除 {removed}")
+    covered = sum(1 for r in repos if r["summary_zh"])
+    print(f"[概述] 中文概述覆盖 {covered}/{len(repos)}")
     print(f"[分类] 人工覆盖 {stats['override']} · 沿用旧分类 {stats['kept']} · "
           f"规则 {stats['rules']} · 未分类 {stats['uncategorized']}")
     for repo in repos:
