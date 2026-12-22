@@ -1,0 +1,271 @@
+{
+  "0x4m4/hexstrike-ai": [
+    "Security",
+    "Penetration Testing"
+  ],
+  "525815266/YYB-Go-Enhanced": [
+    "Productivity & Utility",
+    "Automation"
+  ],
+  "AaronL725/grok-register": [
+    "Productivity & Utility",
+    "Automation"
+  ],
+  "BigPizzaV3/CodexPlusPlus": [
+    "AI / Machine Learning",
+    "AI Agent"
+  ],
+  "Eynnzerr/TelemetryCleaner": [
+    "Mobile Development",
+    "Android"
+  ],
+  "FranzKafkaYu/x-ui": [
+    "Networking & Protocol",
+    "Proxy & Gateway"
+  ],
+  "Futureppo/fuck_baidunetdisk": [
+    "Productivity & Utility",
+    "File Management"
+  ],
+  "HEJustinSun/my-girlfriend-jingtian-latex": [
+    "Learning Resource",
+    "LaTeX Template"
+  ],
+  "Kianuni/Erosion-CN": [
+    "Mobile Development",
+    "iOS"
+  ],
+  "Lemxy/WinRust": [
+    "System Programming",
+    "Windows Shell"
+  ],
+  "LibreSpark/LibreTV": [
+    "Media & Entertainment",
+    "Video & Streaming"
+  ],
+  "LuckyLilliaDev/LuckyLilliaBot": [
+    "Developer Tools",
+    "Bot Framework"
+  ],
+  "MakrSas/ios-topaz": [
+    "Mobile Development",
+    "iOS"
+  ],
+  "Minglink/dsh-infinite-gen-5": [
+    "Security",
+    "Reverse Engineering"
+  ],
+  "Minireel/HGhub": [
+    "Media & Entertainment",
+    "Video & Streaming"
+  ],
+  "NapNeko/NapCatQQ": [
+    "Developer Tools",
+    "Bot Framework"
+  ],
+  "OneDragon-Anything/ZenlessZoneZero-OneDragon": [
+    "Game Development",
+    "Game Automation"
+  ],
+  "OpenMili/aimili-vpngate": [
+    "Networking & Protocol",
+    "Proxy & Gateway"
+  ],
+  "Predidit/Kazumi": [
+    "Media & Entertainment",
+    "Anime"
+  ],
+  "QLHazyCoder/FlowPilot": [
+    "Productivity & Utility",
+    "Automation"
+  ],
+  "QuantumNous/new-api": [
+    "AI / Machine Learning",
+    "AI Gateway"
+  ],
+  "RayWangQvQ/BiliBiliToolPro": [
+    "Productivity & Utility",
+    "Automation"
+  ],
+  "Renly1994/xiaotang-daozai": [
+    "Productivity & Utility",
+    "Desktop Widget"
+  ],
+  "RoutineMiku/apkstart": [
+    "Mobile Development",
+    "Android"
+  ],
+  "Thysrael/Horizon": [
+    "Productivity & Utility",
+    "News & Feeds"
+  ],
+  "_comment": "Muse 人工分类覆盖表：key 为仓库 full_name，value 为 [一级分类, 二级分类]。优先级最高，脚本不会覆盖这里的分类。新星标先由规则分类，哥哥喊 Muse 复核时再把需要修正的条目加到这里。",
+  "alireza0/s-ui": [
+    "Networking & Protocol",
+    "Proxy & Gateway"
+  ],
+  "aozorae/EdgeSSH": [
+    "DevOps & Infrastructure",
+    "Server Management"
+  ],
+  "apple/container": [
+    "DevOps & Infrastructure",
+    "Container & K8s"
+  ],
+  "ccch1mneyyy/dsh-Go": [
+    "AI / Machine Learning",
+    "AI Agent"
+  ],
+  "codewhale-hq/Codewhale": [
+    "AI / Machine Learning",
+    "AI Agent"
+  ],
+  "colbymchenry/codegraph": [
+    "Developer Tools",
+    "Code Intelligence"
+  ],
+  "czg86389-hub/muse2api": [
+    "AI / Machine Learning",
+    "AI Gateway"
+  ],
+  "envoyproxy/envoy": [
+    "Networking & Protocol",
+    "Proxy & Gateway"
+  ],
+  "eze-is/web-access": [
+    "AI / Machine Learning",
+    "AI Agent"
+  ],
+  "fengshao1227/ccg-workflow": [
+    "AI / Machine Learning",
+    "AI Agent"
+  ],
+  "galaxy-s10/billd-desk": [
+    "Productivity & Utility",
+    "Remote Desktop"
+  ],
+  "hasaneyldrm/exercises-dataset": [
+    "Data Engineering",
+    "Dataset"
+  ],
+  "huami1314/GestaltX": [
+    "Mobile Development",
+    "iOS"
+  ],
+  "huilang-me/CF-Server-Monitor": [
+    "DevOps & Infrastructure",
+    "Monitoring"
+  ],
+  "kittors/CliRelay": [
+    "AI / Machine Learning",
+    "AI Gateway"
+  ],
+  "linshenkx/prompt-optimizer": [
+    "AI / Machine Learning",
+    "Prompt Engineering"
+  ],
+  "longbridge/gpui-kit": [
+    "Developer Tools",
+    "GUI Framework"
+  ],
+  "monitor-probe/monitor": [
+    "DevOps & Infrastructure",
+    "Monitoring"
+  ],
+  "morluto/rea": [
+    "Security",
+    "Reverse Engineering"
+  ],
+  "multica-ai/andrej-karpathy-skills": [
+    "AI / Machine Learning",
+    "Agent Skills"
+  ],
+  "mxhm11cr/WSM": [
+    "System Programming",
+    "Compatibility Layer"
+  ],
+  "onecli/onecli": [
+    "Security",
+    "Secret Management"
+  ],
+  "openfilm/openfilm": [
+    "AI / Machine Learning",
+    "Generative Media"
+  ],
+  "pengchujin/aerial-tv": [
+    "Mobile Development",
+    "Android TV"
+  ],
+  "robbietilton/Compositor": [
+    "Media & Entertainment",
+    "Image & Design"
+  ],
+  "rociiu/talorys": [
+    "AI / Machine Learning",
+    "AI Agent"
+  ],
+  "tailscale/tailscale": [
+    "Networking & Protocol",
+    "VPN"
+  ],
+  "traceless/alist-encrypt": [
+    "Productivity & Utility",
+    "File Management"
+  ],
+  "xiaozhou26/Chromix": [
+    "Developer Tools",
+    "Browser Automation"
+  ],
+  "yetone/magpie": [
+    "AI / Machine Learning",
+    "AI Agent"
+  ],
+  "yizhixiaoheigou/10RemoteHub": [
+    "Productivity & Utility",
+    "Remote Desktop"
+  ],
+  "zhaoxuya520/reverse-skill": [
+    "Security",
+    "Reverse Engineering"
+  ],
+  "GeorgeXie2333/usque-app": [
+    "Networking & Protocol",
+    "VPN"
+  ],
+  "dickwu/apple-design-skill": [
+    "Developer Tools",
+    "Design System"
+  ],
+  "bilalgursen/liquid-glass": [
+    "Web Development",
+    "UI Component Library"
+  ],
+  "yzsind/wodenbase": [
+    "Database",
+    "Relational DB"
+  ],
+  "storytold/craft-anything": [
+    "Developer Tools",
+    "Code Intelligence"
+  ],
+  "wrong-nebula/sculta": [
+    "Media & Entertainment",
+    "3D Modeling"
+  ],
+  "h4ckf0r0day/obscura": [
+    "Developer Tools",
+    "Browser Automation"
+  ],
+  "aimod-cc/Agent2API": [
+    "AI / Machine Learning",
+    "AI Gateway"
+  ],
+  "fmhy/FMHY": [
+    "Learning Resource",
+    "Awesome List"
+  ],
+  "sherlock-project/sherlock": [
+    "Security",
+    "OSINT"
+  ]
+}
